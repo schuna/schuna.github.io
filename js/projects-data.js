@@ -1,5 +1,5 @@
 /**
- * Schuna Engineering & Project Command Center — Master Data (v3.2)
+ * Schuna Engineering & Project Command Center — Master Data (v3.3)
  * 15 Core Repositories (All synced in C:\Gemini\*),
  * 7 Live Web Apps Showcase, Category Ecosystem & Actionable To-Do Tracking
  */
@@ -12,11 +12,28 @@ window.SCHUNA_HUB_DATA = {
     bio: "멀티 에이전트 오케스트레이션 및 클라우드 자동화(Squadron, CodexWorkFlow, ClaudeLearn, GoogleDriveManager), 2D 무협 액션 RPG 및 3D 도시·사이버펑크 경영 시뮬레이션 엔진(SwordsMan, CrimsonCore, opencity-3d, OpenSynd), 반도체 신호 무결성 시뮬레이션(DfeLearn, SemiLearn), 인메모리 실습 및 어학 스튜디오(EnglishStudio, RegexLearn, DockerLearn), 그리고 웨이트·유산소·웨어러블 데이터 파이프라인(workout_coach, suunto-fit-analytics)까지 15개 핵심 프로젝트를 통합 관리해요.",
     githubUrl: "https://github.com/schuna",
     pagesUrl: "https://schuna.github.io/",
-    lastInspected: "2026-11-21",
+    lastInspected: "2026-11-28",
     localRuleNote: "로컬 개발 환경 규칙: Node.js v14.15.1 호환 유지 · 5173 포트 충돌 회피 (대체 포트: 5188 / 3200 / 8080 / 8000)"
   },
 
   liveWebApps: [
+    {
+      id: "english-studio",
+      repoName: "EnglishStudio",
+      name: "EnglishStudio (미디어 & 비즈니스·실전 영어 스튜디오)",
+      subtitle: "총 169개 핵심 문장 · 유연 채점 타이핑 · AI 음성 스피킹(STT) · 3D 플래시카드",
+      badge: "실전 영어 169문장",
+      tech: "HTML5 · OKLCH Adaptive Theme · Web Speech API (STT/TTS)",
+      url: "https://schuna.github.io/EnglishStudio/",
+      repoUrl: "https://github.com/schuna/EnglishStudio",
+      description: "미디어·해외여행·디지털·라이프스타일·생산성·비즈니스 미팅 등 169개 핵심 영어 문장을 타이핑, 음성 발화 인식, 플래시카드로 입체 복습하는 스튜디오예요.",
+      keyPoints: [
+        "2026-11-28 업데이트: 디지털·라이프스타일·생산성(31문장) 및 비즈니스 미팅(6문장) 추가로 총 169개 문장 수록",
+        "단어별 Diff 비교 타이핑 연습과 Web Speech API 마이크 실시간 발음 정확도(STT) 채점",
+        "3D 회전 플래시카드, 원어민 TTS 속도 조절(0.8x~1.2x), 셔플, 북마크 및 라이트/다크 테마 지원"
+      ],
+      accent: "indigo"
+    },
     {
       id: "swords-man",
       repoName: "SwordsMan",
@@ -50,23 +67,6 @@ window.SCHUNA_HUB_DATA = {
         "절대시간 휴식 카운트다운 타이머, 화면 꺼짐 방지(Wake Lock), 최근 10주 잔디 히트맵"
       ],
       accent: "rose"
-    },
-    {
-      id: "english-studio",
-      repoName: "EnglishStudio",
-      name: "EnglishStudio (미디어 & 실전 영어 스튜디오)",
-      subtitle: "10개 테마 132개 핵심 문장 · 유연 채점 타이핑 · AI 음성 스피킹(STT) · 3D 플래시카드",
-      badge: "실전 영어 132문장",
-      tech: "HTML5 · OKLCH Adaptive Theme · Web Speech API (STT/TTS)",
-      url: "https://schuna.github.io/EnglishStudio/",
-      repoUrl: "https://github.com/schuna/EnglishStudio",
-      description: "미디어·해외여행·실전 회화(Speak 엄선) 등 10개 카테고리 132개 핵심 영어 문장을 타이핑, 음성 발화 인식, 플래시카드로 입체 복습하는 스튜디오예요.",
-      keyPoints: [
-        "Speak 실전 회화 94문장 대거 추가로 총 10개 카테고리 132개 핵심 문장 커리큘럼 완비",
-        "단어별 Diff 비교 타이핑 연습과 Web Speech API 마이크 실시간 발음 정확도(STT) 채점",
-        "3D 회전 플래시카드, 원어민 TTS 속도 조절(0.8x~1.2x), 셔플, 북마크 및 라이트/다크 테마 지원"
-      ],
-      accent: "indigo"
     },
     {
       id: "regex-learn",
@@ -153,8 +153,8 @@ window.SCHUNA_HUB_DATA = {
       shortName: "AI · 자동화",
       icon: "cpu",
       color: "violet",
-      description: "멀티 에이전트 거버넌스(Squadron, CodexWorkFlow, ClaudeLearn) 및 Google Drive 시맨틱 자동 분류 대시보드(GoogleDriveManager)",
-      synergy: "ClaudeLearn(토큰 압축·코칭)과 CodexWorkFlow(작업 단위 상태·검증 루프)가 Squadron(이종 멀티 에이전트 거버넌스)으로 통합되고, GoogleDriveManager(영구 제외 관리 탭 포함 시맨틱 분류기)로 클라우드 문서 자산까지 자동 관리해요."
+      description: "멀티 에이전트 거버넌스(Squadron Phase 4 대시보드, CodexWorkFlow, ClaudeLearn) 및 Google Drive 시맨틱 자동 분류(GoogleDriveManager)",
+      synergy: "ClaudeLearn(토큰 압축)과 CodexWorkFlow(작업 단위 검증)가 Squadron(Phase 4 실시간 WebSocket 관제 대시보드 포함)으로 통합되고, GoogleDriveManager로 클라우드 문서 자산까지 자동 관리해요."
     },
     {
       id: "game-engine",
@@ -162,8 +162,8 @@ window.SCHUNA_HUB_DATA = {
       shortName: "게임 · 시뮬 엔진",
       icon: "gamepad",
       color: "indigo",
-      description: "2D 쿼터뷰 무협 액션 RPG(SwordsMan, CrimsonCore), Three.js 3D 로우폴리 도시건설(opencity-3d), 사이버펑크 메가코프 경영·전술 시뮬레이션(OpenSynd)",
-      synergy: "결정론적 헤드리스 시뮬레이션 코어와 렌더링/UI 분리 원칙을 바탕으로 2D 아이소메트릭 무협 RPG(SwordsMan·CrimsonCore)부터 Three.js 3D 도시건설(opencity-3d), 거시 물류와 미시 분대 전술을 결합한 OpenSynd까지 확장하고 있어요."
+      description: "2D 쿼터뷰 무협 액션 RPG(SwordsMan, CrimsonCore), Three.js 3D 도시·대중교통 빌더(opencity-3d), 사이버펑크 메가코프 시뮬레이션(OpenSynd)",
+      synergy: "결정론적 시뮬레이션 코어와 렌더링/UI 분리 원칙을 바탕으로 2D 무협 RPG(SwordsMan·CrimsonCore), 모노레일·교량·주야간을 갖춘 Three.js 3D 도시건설(opencity-3d), 이산 고도·3계층 AI를 명세한 OpenSynd까지 확장하고 있어요."
     },
     {
       id: "sw-learning",
@@ -171,8 +171,8 @@ window.SCHUNA_HUB_DATA = {
       shortName: "SW · 어학 학습",
       icon: "terminal",
       color: "emerald",
-      description: "백엔드 서버 없이 브라우저 단독으로 동작하는 132문장 AI 음성 영어 스튜디오(EnglishStudio), 정규식 디버거(RegexLearn), 가상 도커(DockerLearn)",
-      synergy: "10개 테마 132문장 STT/TTS 영어 스튜디오(EnglishStudio), AST 트레이서(RegexLearn), 인메모리 가상 도커 엔진(DockerLearn) 모두 100% 클라이언트 사이드 웹앱으로 즉시 실습할 수 있어요."
+      description: "백엔드 서버 없이 브라우저 단독으로 동작하는 169문장 AI 음성 영어 스튜디오(EnglishStudio), 정규식 디버거(RegexLearn), 가상 도커(DockerLearn)",
+      synergy: "169문장 STT/TTS 영어 스튜디오(EnglishStudio), AST 트레이서(RegexLearn), 인메모리 가상 도커 엔진(DockerLearn) 모두 100% 클라이언트 사이드 웹앱으로 즉시 실습할 수 있어요."
     },
     {
       id: "semiconductor",
@@ -189,8 +189,8 @@ window.SCHUNA_HUB_DATA = {
       shortName: "피트니스 · 데이터",
       icon: "activity",
       color: "rose",
-      description: "웨이트·슈퍼세트·유산소 트래킹 모바일 코치(workout_coach)와 2,228세션 Suunto 워치 분석 대시보드(suunto-fit-analytics)",
-      synergy: "workout_coach에서 기록·동기화한 웨이트(무게·1RM·슈퍼세트) 및 유산소/러닝머신 데이터(Google Sheets)와 Suunto 워치의 심박·수면·회복·TSS(PMC) 지표를 결합해 훈련 부하를 정밀하게 관리해요."
+      description: "웨이트·슈퍼세트·유산소 트래킹 모바일 코치(workout_coach)와 레이스 예측·SNS 인포그래픽 카드 생성기를 탑재한 Suunto 대시보드(suunto-fit-analytics)",
+      synergy: "workout_coach에서 기록한 웨이트·유산소 데이터(Google Sheets)와 Suunto 워치의 심박·회복·Jack Daniels 훈련 페이스·인포그래픽 카드를 결합해 훈련과 기록 공유를 완성해요."
     }
   ],
 
@@ -200,53 +200,124 @@ window.SCHUNA_HUB_DATA = {
       badge: "AI 오케스트레이션 & 자동화",
       color: "violet",
       nodes: ["ClaudeLearn", "CodexWorkFlow", "Squadron", "GoogleDriveManager"],
-      summary: "단일 에이전트 토큰 절감과 상태 벡터(PROGRESS.md) 관리 기법을 이종 멀티 에이전트 거버넌스(Squadron) 및 Google Drive 시맨틱 자동 분류·제외 관리(GoogleDriveManager)로 확장했어요."
+      summary: "단일 에이전트 토큰 절감과 상태 벡터(PROGRESS.md) 관리를 이종 멀티 에이전트 실시간 웹 관제(Squadron Phase 4) 및 Google Drive 시맨틱 자동 분류(GoogleDriveManager)로 확장했어요."
     },
     {
       track: "2D/3D Game Engines & Interactive Simulators",
       badge: "게임 엔진 & 웹 시뮬레이터 9종",
       color: "amber",
       nodes: ["opencity-3d", "OpenSynd", "SwordsMan", "CrimsonCore", "EnglishStudio", "RegexLearn", "DockerLearn", "SemiLearn", "DfeLearn"],
-      summary: "결정론적 시뮬레이션 코어 기반의 3D 도시건설(opencity-3d)·사이버펑크 전술 타이쿤(OpenSynd)·2D 무협 RPG(SwordsMan·CrimsonCore)와 5종의 브라우저 학습 시뮬레이터가 유기적으로 연결돼요."
+      summary: "모노레일·주야간을 지원하는 3D 도시건설(opencity-3d), 이산 고도·결정론적 Job 병합을 설계한 OpenSynd, 2D 무협 RPG(SwordsMan·CrimsonCore)와 5종의 학습 웹앱이 연결돼요."
     },
     {
       track: "Quantified-Self Fitness Track",
       badge: "스포츠 데이터 파이프라인",
       color: "rose",
       nodes: ["workout_coach", "suunto-fit-analytics"],
-      summary: "웨이트 슈퍼세트·유산소/러닝머신·구글시트 동기화를 지원하는 모바일 PWA 코치와 2,228세션 FIT/GPX/NDJSON 고속 분석 대시보드(CTL/ATL/TSB)가 서로 보완해요."
+      summary: "웨이트 슈퍼세트·유산소 트래킹 PWA 코치와 Jack Daniels 훈련 페이스·레이스 예측·1080×1350 SNS 인포그래픽 카드 생성을 지원하는 Suunto 분석 대시보드가 상호 보완해요."
     }
   ],
 
   repositories: [
     {
+      id: "english-studio",
+      name: "EnglishStudio",
+      title: "EnglishStudio (미디어 & 비즈니스·실전 영어 스튜디오)",
+      subtitle: "총 169개 핵심 문장 · 유연 채점 타이핑 · Web Speech AI 음성 스피킹(STT) · 3D 플래시카드 웹앱",
+      category: "sw-learning",
+      categoryLabel: "SW · 어학 학습",
+      visibility: "public",
+      language: "HTML",
+      techStack: ["HTML5 / JS", "OKLCH Adaptive Theme", "Web Speech API (STT/TTS)", "3D CSS Flip", "169 Curated Sentences"],
+      repoUrl: "https://github.com/schuna/EnglishStudio",
+      liveUrl: "https://schuna.github.io/EnglishStudio/",
+      liveStatus: "live",
+      deployType: "static-webapp",
+      statusBadge: "비즈니스·생산성 포함 169문장 확장 · Live",
+      statusLevel: "completed",
+      progress: 99,
+      lastUpdated: "2026-11-28",
+      summary: "미디어·해외여행·실전 회화에 이어 디지털·라이프스타일·생산성(31문장) 및 비즈니스 미팅(6문장)까지 총 169개 핵심 영어 표현을 타이핑 연습, 실시간 마이크 음성 발화 인식(STT), 3D 플래시카드, 전체 표현 목록의 4가지 뷰로 학습하는 웹앱이에요.",
+      highlights: [
+        "2026-11-28 업데이트: 디지털·라이프스타일·생산성(ID 133~163) 및 비즈니스 미팅(ID 164~169) 문장을 추가해 총 169개 문장 수록 및 문장부호 정규화 완료",
+        "유연 채점 타이핑 뷰: 대소문자·문장부호 무관 채점, 단어 단위 Diff 비교, 첫 글자/핵심 어휘 힌트 및 표현 해설",
+        "Web Speech API 음성 스피킹 뷰: 브라우저 마이크 음성 인식(STT) 연동 실시간 발음 정확도 점수 산출",
+        "3D 회전 플래시카드, 원어민 발음 재생(TTS 0.8x~1.2x 속도 조절), 글로벌 셔플, 중요 문장 북마크 및 라이트/다크 테마 지원"
+      ],
+      relationNote: "RegexLearn·DockerLearn과 함께 별도 백엔드 없이 브라우저 내장 API만으로 완결된 인터랙티브 학습 경험을 제공해요.",
+      todos: [
+        { id: "en-1", text: "169개 문장 중 북마크 및 오답 문장만 모아 푸는 집중 복습 필터 고도화 검토", priority: "low", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\EnglishStudio",
+        port: "Live / 8082",
+        command: "cd C:\\Gemini\\EnglishStudio\npython -m http.server 8082",
+        note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/EnglishStudio/"
+      }
+    },
+    {
+      id: "open-synd",
+      name: "OpenSynd",
+      title: "OpenSynd (Project Syndicate-Tycoon)",
+      subtitle: "이산 고도(Discrete Elevation) · 결정론적 Job 병합 · 3계층 AI를 갖춘 사이버펑크 메가코프 경영·전술 시뮬레이션",
+      category: "game-engine",
+      categoryLabel: "게임 · 시뮬 엔진",
+      visibility: "private",
+      language: "C# / Architecture",
+      techStack: ["OpenSynd.Core (.NET Standard 2.1)", "Unity 6 LTS (URP)", "20Hz Deterministic Tick", "Discrete Elevation Grid", "3-Tier AI & AOT Safety"],
+      repoUrl: "https://github.com/schuna/OpenSynd",
+      liveUrl: null,
+      deployType: "local-app",
+      statusBadge: "이산 고도·결정론 병합·3계층 AI 명세 확정",
+      statusLevel: "active",
+      progress: 55,
+      lastUpdated: "2026-11-26",
+      summary: "물류망 독점을 통한 거시적 도시 지배력 확보(OpenTTD 메커니즘)와 4인 사이보그 요원 분대를 이용한 경쟁사 노선 파괴·화물 탈취·관료 포섭(Syndicate 메커니즘)을 단일 양방향 루프로 결합한 클린룸 구현 프로젝트예요.",
+      highlights: [
+        "2026-11-26 업데이트(e8580bf): 이산 고도(Discrete Elevation)·고가교/지하차도, 멀티스레드 Job 결과의 결정론적 병합(Deterministic Merge), AOT 직렬화 안전성, 3계층 경쟁사 AI 및 디버그/i18n 명세 확정",
+        "계층형 이중 해상도 그리드: 1 Macro Tile(16m×16m 물류·건물) = 8×8 Micro Sub-cells(2m×2m 엄폐·LOS·시가전) 및 Active Tactical Bubble LOD",
+        "이원화 결정론적 클록: 20Hz(50ms) 고정 시뮬레이션 틱과 거시 경제 사이클(1 Econ Day = 60초) 분리 및 전술 일시정지(Spacebar) 익스플로잇 차단",
+        "워크스테이션·타깃 하드웨어 사양 기준선 및 데이터 팩(JSON Schema + MessagePack) 아키텍처 수립 완료"
+      ],
+      relationNote: "opencity-3d의 헤드리스 도시·물류 시뮬레이션 설계를 사이버펑크 기업 전쟁 및 실시간 분대 전술로 확장하는 차기작이에요.",
+      todos: [
+        { id: "os-1", text: "Phase 0/1: OpenSynd.Core 20Hz 결정론적 클록, 이산 고도 포함 이중 해상도 그리드 및 ICommand 큐 구현", priority: "high", done: false },
+        { id: "os-2", text: "3단계 자원 변환 체인(원자재 → 가공품 → 군용 의체/뉴럴 칩) 및 4인 분대 호송대 습격 버티컬 슬라이스 구축", priority: "medium", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\OpenSynd",
+        port: "Design / Core",
+        command: "cd C:\\Gemini\\OpenSynd\nGet-Content .\\plan.md -TotalCount 60",
+        note: "C:\\Gemini\\OpenSynd\\plan.md 상용 구현 마스터 계획서 수록"
+      }
+    },
+    {
       id: "opencity-3d",
       name: "opencity-3d",
       title: "OpenCity 3D (3D 로우폴리 도시건설 시뮬레이터)",
-      subtitle: "TypeScript + Three.js + Vite 기반 결정론적 헤드리스 도시 시뮬레이션 코어 & 3D 디오라마 웹 빌더",
+      subtitle: "모노레일·교량·랜드마크·주야간 사이클·멀티슬롯 세이브를 갖춘 TypeScript + Three.js 3D 시티빌더",
       category: "game-engine",
       categoryLabel: "게임 · 시뮬 엔진",
       visibility: "private",
       language: "TypeScript",
-      techStack: ["TypeScript", "Three.js 0.152", "Vite 2.9", "Headless Sim Core", "Glassmorphism HUD", "MIT License"],
+      techStack: ["TypeScript", "Three.js 0.152", "Vite 2.9", "Headless Sim Core", "Web Audio BGM/SFX", "MIT License"],
       repoUrl: "https://github.com/schuna/opencity-3d",
       liveUrl: null,
       deployType: "local-server",
-      statusBadge: "3D 시티빌더 MVP & 시뮬 테스트 완료",
+      statusBadge: "모노레일·랜드마크·주야간·멀티세이브 확장 완료",
       statusLevel: "completed",
-      progress: 90,
+      progress: 96,
       lastUpdated: "2026-11-21",
-      summary: "OpenTTD에서 영감을 받아 순수 TypeScript 헤드리스 시뮬레이션 코어(src/sim/)와 Three.js 인스턴싱 3D 로우폴리 렌더러(src/render/), 한국어 웹 HUD(src/ui/)를 엄격히 분리해 구축한 3D 도시건설 시뮬레이터 MVP예요.",
+      summary: "OpenTTD에서 영감을 받아 순수 TypeScript 헤드리스 시뮬레이션 코어(src/sim/)와 Three.js 인스턴싱 3D 로우폴리 렌더러(src/render/), 한국어 웹 HUD(src/ui/)를 분리해 구축한 3D 도시건설 시뮬레이터예요.",
       highlights: [
-        "3D 로우폴리 디오라마 월드: 32×32 지형(평지·강물·숲·언덕), 회전하는 풍력 발전소, 분수 공원, Lv.1~3 RCI 건물 및 실시간 도로 차량 트래픽",
-        "직관적 드래그 건설 도구: L자 직교 도로 드래그(1), 사각형 구역 드래그(주거 2 / 상업 3 / 공업 4 / 철거 X), 발전소(5), 공원(6) 및 비용 프리뷰",
-        "헤드리스 도시 시뮬레이션: 전력망 BFS 전파, 지가·오염도 방사 계산, RCI 수요·행복도·건물 성장, 세율(5~15%) 조절 및 월간 세수 정산",
-        "지도 오버레이(기본 / 지가 / 전력 / 오염), localStorage 도시 저장/불러오기 및 Node 헤드리스 단위 테스트(npm run test:sim) 완비"
+        "2026-11-21 대규모 확장(122e8dd): 교량 건설, 모노레일·대중교통 노선, 발전소 유형 다변화, 공공 서비스(소방/경찰), 랜드마크, 주야간 조명 사이클 및 사운드 효과 추가",
+        "세이브·편의성 고도화(04c697e): 렌더러/시뮬레이션 동기화 수정, 멀티 슬롯 저장, 자동 저장(Auto-save), JSON 내보내기/가져오기, 도시 이름 변경 및 실행 취소(Undo) 지원",
+        "헤드리스 도시 시뮬레이션: 전력망 BFS 전파, 지가·오염도 방사 계산, RCI 수요·행복도·건물 Lv.1~3 성장, 세율(5~15%) 조절 및 월간 세수 정산",
+        "지도 오버레이(기본 / 지가 / 전력 / 오염) 및 Node 헤드리스 단위 테스트(npm run test:sim) 완비"
       ],
       relationNote: "로컬 C:\\Gemini\\OpenTTD 폴더와 동기화되어 있으며, 결정론적 시뮬레이션 코어 분리 설계를 OpenSynd와 공유해요.",
       todos: [
-        { id: "oc-1", text: "GitHub Pages 정적 배포(relative base './') 또는 대중교통(버스/철도) 노선 레이어 확장 검토", priority: "medium", done: false },
-        { id: "oc-2", text: "화재·정전 등 도시 이벤트와 긴급 서비스(소방서/경찰서) 커버리지 반경 시뮬레이션 추가 검토", priority: "low", done: false }
+        { id: "oc-1", text: "GitHub Pages 정적 배포(relative base './') 또는 시나리오 미션 모드 추가 검토", priority: "low", done: false }
       ],
       localLaunch: {
         path: "C:\\Gemini\\OpenTTD",
@@ -256,39 +327,39 @@ window.SCHUNA_HUB_DATA = {
       }
     },
     {
-      id: "open-synd",
-      name: "OpenSynd",
-      title: "OpenSynd (Project Syndicate-Tycoon)",
-      subtitle: "OpenTTD 거시 물류 공급망 + Syndicate 4인 사이보그 분대 전술 공작을 융합한 사이버펑크 메가코프 시뮬레이션",
-      category: "game-engine",
-      categoryLabel: "게임 · 시뮬 엔진",
-      visibility: "private",
-      language: "C# / Architecture",
-      techStack: ["OpenSynd.Core (.NET Standard 2.1)", "Unity 6 LTS (URP)", "20Hz Deterministic Tick", "Dual-Resolution Grid", "HPA* / C# Job System"],
-      repoUrl: "https://github.com/schuna/OpenSynd",
-      liveUrl: null,
-      deployType: "local-app",
-      statusBadge: "마스터 아키텍처 & 개발 계획서 수립 완료",
-      statusLevel: "active",
-      progress: 40,
-      lastUpdated: "2026-11-20",
-      summary: "물류망 독점을 통한 거시적 도시 지배력 확보(OpenTTD 메커니즘)와 4인 사이보그 요원 분대를 이용한 경쟁사 노선 파괴·화물 탈취·관료 포섭(Syndicate 메커니즘)을 단일 양방향 루프로 결합한 클린룸 구현 중심 프로젝트예요.",
+      id: "workout-coach",
+      name: "workout_coach",
+      title: "Workout Coach (웨이트 & 유산소 트레이닝 어시스턴트)",
+      subtitle: "웨이트 슈퍼세트 & 유산소/러닝머신 트래킹 · 절대시간 휴식 타이머 · 구글 시트 연동 모바일 PWA",
+      category: "fitness-analytics",
+      categoryLabel: "피트니스 · 데이터",
+      visibility: "public",
+      language: "HTML",
+      techStack: ["HTML5 / JS", "PWA (sw.js v2)", "Screen Wake Lock API", "Google Apps Script", "Adaptive Light/Dark UI"],
+      repoUrl: "https://github.com/schuna/workout_coach",
+      liveUrl: "https://schuna.github.io/workout_coach/",
+      liveStatus: "live",
+      deployType: "static-webapp",
+      statusBadge: "유산소/러닝머신 추가 & 시트 동기화 개선 (Live)",
+      statusLevel: "completed",
+      progress: 99,
+      lastUpdated: "2026-11-21",
+      summary: "스마트폰 홈 화면에 설치해 체육관 오프라인 환경에서도 바로 쓰는 웨이트 & 유산소 트레이닝 전용 PWA예요. 유산소/러닝머신 트래킹과 2~3종목 슈퍼세트 바구니 진행, 구글 시트 동기화를 지원해요.",
       highlights: [
-        "계층형 이중 해상도 그리드: 1 Macro Tile(16m×16m 물류·건물) = 8×8 Micro Sub-cells(2m×2m 엄폐·LOS·시가전) 및 Active Tactical Bubble LOD",
-        "이원화 결정론적 클록: 20Hz(50ms) 고정 시뮬레이션 틱과 거시 경제 사이클(1 Econ Day = 60초) 분리 및 전술 일시정지(Spacebar) 익스플로잇 차단",
-        "엔진 비종속 코어 설계: UnityEngine 참조를 배제한 순수 C# OpenSynd.Core(커맨드 큐·헤드리스 테스트·MessagePack 세이브) + OpenSynd.Unity 프레젠테이션 분리",
-        "GPL 오염을 원천 차단하는 Clean-Room & Specification Wall 거버넌스 및 단계별 마일스톤(Phase 0~4) 확정"
+        "유산소/러닝머신 운동 기록 기능을 추가하고 구글 시트 로컬 시간대 및 웨이트 데이터 전송 정합성 완비",
+        "운동 선택 바구니(Dock) & 다중 종목 진행: 2~3개 종목을 골라 슈퍼세트 또는 순차 진행으로 끊김 없이 수행",
+        "종목별 최근 수행 무게·횟수 원터치 불러오기, Epley 추정 1RM 트래킹, 오차 없는 절대시간 휴식 타이머",
+        "클린 라이트/다크 테마 전환, 최근 10주 잔디 히트맵, 구글 스프레드시트 양방향 동기화 완비"
       ],
-      relationNote: "opencity-3d의 헤드리스 도시·물류 시뮬레이션 설계를 사이버펑크 기업 전쟁 및 실시간 분대 전술로 확장하는 차기작이에요.",
+      relationNote: "현재 https://schuna.github.io/workout_coach/ 에서 운영 중이며, 웨이트·유산소 기록은 suunto-fit-analytics의 심박·회복 지표와 상호 보완돼요.",
       todos: [
-        { id: "os-1", text: "Phase 0/1: OpenSynd.Core 20Hz 결정론적 클록, 이중 해상도 그리드 자료구조 및 ICommand 큐 프로토타입 구현", priority: "high", done: false },
-        { id: "os-2", text: "3단계 자원 변환 체인(원자재 → 가공품 → 군용 의체/뉴럴 칩) 및 4인 분대 호송대 습격 버티컬 슬라이스 구축", priority: "medium", done: false }
+        { id: "wc-1", text: "자주 묶어 하는 슈퍼세트·유산소 마무리 루틴 프리셋 저장 기능 검토", priority: "low", done: false }
       ],
       localLaunch: {
-        path: "C:\\Gemini\\OpenSynd",
-        port: "Design / Core",
-        command: "cd C:\\Gemini\\OpenSynd\nGet-Content .\\plan.md -TotalCount 60",
-        note: "C:\\Gemini\\OpenSynd\\plan.md 상용 구현 마스터 계획서 수록"
+        path: "C:\\Gemini\\workout_coach",
+        port: "Live / 8081",
+        command: "cd C:\\Gemini\\workout_coach\npython -m http.server 8081",
+        note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/workout_coach/"
       }
     },
     {
@@ -311,7 +382,7 @@ window.SCHUNA_HUB_DATA = {
       lastUpdated: "2026-11-19",
       summary: "1993년 클래식 쿼터뷰 무협 액션 RPG의 감성과 12챕터 장편 서사 구조를 계승하면서, 외부 저작권 이미지·음원 없이 100% 코드로 생성되는 2D 도트 그래픽과 Web Audio 5음계 신스로 구현한 퍼블릭 웹/모바일 액션 RPG예요.",
       highlights: [
-        "2026-11-19 업데이트: CSS Grid minmax(0, 1fr) 및 캔버스 리사이즈 분리로 스마트폰 세로·가로 모드 모두 빈틈없는 뷰포트 자동 맞춤 구현",
+        "CSS Grid minmax(0, 1fr) 및 캔버스 리사이즈 분리로 스마트폰 세로·가로 모드 모두 빈틈없는 뷰포트 자동 맞춤 구현",
         "Phase 5 경량 모듈 아키텍처: content / systems / engine / audio / ui 분리 및 외부 에셋 의존성 0% 달성",
         "창작 오리지널 12챕터 시나리오(청운산문 → 낙양 객잔 → 태행산 → 매화장 결전) 및 4종 멀티 엔딩(em1~3, d9)",
         "3단계 공격 프레임(WINDUP/ACTIVE/RECOVER), 저스트 패링(Q), 경공 도약(X), 5대 무공(1~5) 및 https://schuna.github.io/SwordsMan/ 라이브 배포"
@@ -344,9 +415,9 @@ window.SCHUNA_HUB_DATA = {
       statusLevel: "completed",
       progress: 98,
       lastUpdated: "2026-11-19",
-      summary: "1993년 동방불패(소오강호) DOS판의 쿼터뷰 감성을 현대 웹 기술로 재해석한 코어 엔진 레포지터리예요. 최근 업데이트(f47e347)로 12챕터 전체 시나리오와 5대 무공, 컷신, 멀티 엔딩, 세이브 v3가 메인 브랜치에 완전 통합되었어요.",
+      summary: "1993년 동방불패(소오강호) DOS판의 쿼터뷰 감성을 현대 웹 기술로 재해석한 코어 엔진 레포지터리예요. 12챕터 전체 시나리오와 5대 무공, 컷신, 멀티 엔딩, 세이브 v3가 메인 브랜치에 완전 통합되어 있어요.",
       highlights: [
-        "2026-11-19 업데이트: 기존 6챕터 프로토타입에서 12챕터 전체 시나리오, 5대 무공, 레터박스 컷신, 4종 멀티 엔딩 및 Save v3 통합 완료",
+        "기존 6챕터 프로토타입에서 12챕터 전체 시나리오, 5대 무공, 레터박스 컷신, 4종 멀티 엔딩 및 Save v3 통합 완료",
         "ReadOnlyUIState 스냅샷 및 CombatEvent 버스 기반의 깔끔한 로직·UI 분리 설계",
         "public/assets/ 로컬 원작 컷신(.mp4) 및 BGM 존재 시 자동 재생하고 없을 때 프로시저럴 신스로 폴백하는 하이브리드 로더",
         "SwordsMan과 양방향으로 엔진·시나리오 개선 사항을 공유하는 마스터 코어 저장소"
@@ -381,7 +452,7 @@ window.SCHUNA_HUB_DATA = {
       lastUpdated: "2026-11-19",
       summary: "Google Drive에 흩어진 파일들을 의미적 유사성 기준 5대 대분류로 구조화하고, 10ms 이내 실시간 검색, 체크박스 선택형 Inbox 자동 분류, 그리고 분류 제외(Ignore) 파일 영구 관리 기능을 제공하는 로컬 웹 대시보드예요.",
       highlights: [
-        "2026-11-19 업데이트: Inbox 분류 대상에서 특정 파일을 영구 제외/무시(Ignore)하고 제외 목록 탭에서 복원·관리하는 기능 및 API 추가",
+        "Inbox 분류 대상에서 특정 파일을 영구 제외/무시(Ignore)하고 제외 목록 탭에서 복원·관리하는 기능 및 API 완비",
         "초고속 시맨틱 탐색기(localhost:5188): Ctrl+K 즉시 필터링, 카테고리 트리·문서 타입별 필터, 구글 웹 뷰어 원클릭 연결",
         "Inbox 스마트 자동 분류기: DDR5·반도체 등 도메인 규칙 매칭, 하위 폴더 자동 생성, 체크박스 선택형 일괄 이동 지원",
         "무삭제 안전 원칙(삭제 권한 원천 배제) 및 data/operations.jsonl 감사 로그 기반 언제든 원상 복구 가능"
@@ -398,112 +469,75 @@ window.SCHUNA_HUB_DATA = {
       }
     },
     {
-      id: "workout-coach",
-      name: "workout_coach",
-      title: "Workout Coach (웨이트 & 유산소 트레이닝 어시스턴트)",
-      subtitle: "웨이트 슈퍼세트 & 유산소/러닝머신 트래킹 · 절대시간 휴식 타이머 · 구글 시트 연동 모바일 PWA",
+      id: "suunto-fit-analytics",
+      name: "suunto-fit-analytics",
+      title: "Suunto Fit Analytics & Dashboard",
+      subtitle: "2,228세션 운동·수면·PMC 분석 · Jack Daniels 5대 훈련 페이스 & 레이스 예측 · SNS 인포그래픽 카드 생성기",
       category: "fitness-analytics",
       categoryLabel: "피트니스 · 데이터",
-      visibility: "public",
-      language: "HTML",
-      techStack: ["HTML5 / JS", "PWA (sw.js v2)", "Screen Wake Lock API", "Google Apps Script", "Adaptive Light/Dark UI"],
-      repoUrl: "https://github.com/schuna/workout_coach",
-      liveUrl: "https://schuna.github.io/workout_coach/",
-      liveStatus: "live",
-      deployType: "static-webapp",
-      statusBadge: "유산소/러닝머신 추가 & 시트 동기화 개선 (Live)",
+      visibility: "private",
+      language: "Python",
+      techStack: ["Python 3.10+", "FastAPI", "SQLite (2.8MB)", "Jack Daniels VDOT", "Pillow Infographic Card", "Chart.js / Leaflet"],
+      repoUrl: "https://github.com/schuna/suunto-fit-analytics",
+      liveUrl: null,
+      deployType: "local-server",
+      statusBadge: "레이스 예측 & SNS 인포그래픽 카드 생성 완료",
       statusLevel: "completed",
-      progress: 99,
-      lastUpdated: "2026-11-21",
-      summary: "스마트폰 홈 화면에 설치해 체육관 오프라인 환경에서도 바로 쓰는 웨이트 & 유산소 트레이닝 전용 PWA예요. 2026-11-21 업데이트로 유산소/러닝머신 트래킹이 추가되고 구글 시트 로컬 시간·웨이트 전송 정확도가 개선되었어요.",
+      progress: 96,
+      lastUpdated: "2026-11-14",
+      summary: "Suunto 스마트워치 2,228개 운동 세션과 954일 생체 데이터를 초고속 인덱싱하고, 러닝(4,808km)·웨이트(405세션)·PMC 훈련부하 분석부터 Jack Daniels 5단계 훈련 페이스와 SNS 공유용 인포그래픽 카드(1080×1350) 생성까지 제공하는 대시보드예요.",
       highlights: [
-        "2026-11-21 업데이트: 유산소/러닝머신 운동 기록 기능을 추가하고 구글 시트 로컬 시간대 및 웨이트 데이터 전송 버그 해결",
-        "운동 선택 바구니(Dock) & 다중 종목 진행: 2~3개 종목을 골라 슈퍼세트 또는 순차 진행으로 끊김 없이 수행",
-        "종목별 최근 수행 무게·횟수 원터치 불러오기, Epley 추정 1RM 트래킹, 오차 없는 절대시간 휴식 타이머",
-        "클린 라이트/다크 테마 전환, 최근 10주 잔디 히트맵, 구글 스프레드시트 양방향 동기화 완비"
+        "최신 동기화 반영(802cf08, fcff844): 월별·전체 누적 기록을 1080×1350 고해상도 PNG로 렌더링하는 SNS 스포츠 인포그래픽 카드 생성기(generate_card.py) 및 레이스 기록 예측·Jack Daniels 5대 훈련 페이스 탭 추가",
+        "Pure-Python 고속 바이너리 파서(etl.py): 2,228개 운동 세션 및 954일 치 일별 생체 데이터를 2.8MB SQLite DB로 인덱싱",
+        "누적 분석 하이라이트: 러닝 853세션(4,808km, 평균 페이스 6:40/km, 최고 VO2max 52.8), 웨이트 405세션(291.2시간), 더블데이 208일",
+        "스포츠 과학 지표: 일별 훈련 부하(TSS) 기반 체력(CTL), 피로(ATL), 컨디션(TSB) PMC 차트 및 수면·회복 상관관계 분석"
       ],
-      relationNote: "현재 https://schuna.github.io/workout_coach/ 에서 운영 중이며, 웨이트·유산소 기록은 suunto-fit-analytics의 심박·회복 지표와 상호 보완돼요.",
+      relationNote: "workout_coach의 세트별 중량·슈퍼세트·유산소 기록과 Suunto 워치의 심박·칼로리·수면·TSB 컨디션 지표를 연결하는 데이터 웨어하우스예요.",
       todos: [
-        { id: "wc-1", text: "자주 묶어 하는 슈퍼세트·유산소 마무리 루틴 프리셋 저장 기능 검토", priority: "low", done: false }
+        { id: "sf-2", text: "신규 Suunto Export 압축파일 드롭 시 변경분만 반영하는 증분 ETL(Incremental Indexing) 스크립트 고도화", priority: "medium", done: false },
+        { id: "sf-3", text: "workout_coach 구글 시트 데이터와 Suunto Gym 세션을 타임스탬프로 매칭하는 통합 뷰 기획", priority: "low", done: false }
       ],
       localLaunch: {
-        path: "C:\\Gemini\\workout_coach",
-        port: "Live / 8081",
-        command: "cd C:\\Gemini\\workout_coach\npython -m http.server 8081",
-        note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/workout_coach/"
-      }
-    },
-    {
-      id: "english-studio",
-      name: "EnglishStudio",
-      title: "EnglishStudio (미디어 & 실전 영어 복습 스튜디오)",
-      subtitle: "10개 카테고리 132개 핵심 문장 · 유연 채점 타이핑 · Web Speech AI 음성 스피킹(STT) · 3D 플래시카드",
-      category: "sw-learning",
-      categoryLabel: "SW · 어학 학습",
-      visibility: "public",
-      language: "HTML",
-      techStack: ["HTML5 / JS", "OKLCH Adaptive Theme", "Web Speech API (STT/TTS)", "3D CSS Flip", "132 Curated Sentences"],
-      repoUrl: "https://github.com/schuna/EnglishStudio",
-      liveUrl: "https://schuna.github.io/EnglishStudio/",
-      liveStatus: "live",
-      deployType: "static-webapp",
-      statusBadge: "10개 테마 132문장 대규모 확장 · Live",
-      statusLevel: "completed",
-      progress: 99,
-      lastUpdated: "2026-11-20",
-      summary: "미디어·해외여행·실전 회화(Speak 엄선 94문장 신규 추가) 등 10개 카테고리 총 132개 핵심 영어 표현을 타이핑 연습, 실시간 마이크 음성 발화 인식(STT), 3D 플래시카드, 전체 표현 목록의 4가지 뷰로 입체 학습하는 웹앱이에요.",
-      highlights: [
-        "2026-11-20 업데이트: Speak 스크린샷 기반 10개 카테고리 94문장을 신규 추가해 총 132개 핵심 영어 문장으로 커리큘럼 대폭 확장",
-        "유연 채점 타이핑 뷰: 대소문자·문장부호 무관 채점, 단어 단위 Diff 비교, 첫 글자/핵심 어휘 힌트 및 표현 해설",
-        "Web Speech API 음성 스피킹 뷰: 브라우저 마이크 음성 인식(STT) 연동 실시간 발음 정확도 점수 산출",
-        "3D 회전 플래시카드, 원어민 발음 재생(TTS 0.8x~1.2x 속도 조절), 글로벌 셔플, 중요 문장 북마크 및 라이트/다크 테마 지원"
-      ],
-      relationNote: "RegexLearn·DockerLearn과 함께 별도 백엔드 없이 브라우저 내장 API만으로 완결된 인터랙티브 학습 경험을 제공해요.",
-      todos: [
-        { id: "en-1", text: "132개 문장 중 북마크 및 오답 문장만 모아 푸는 집중 복습 필터 고도화 검토", priority: "low", done: false }
-      ],
-      localLaunch: {
-        path: "C:\\Gemini\\EnglishStudio",
-        port: "Live / 8082",
-        command: "cd C:\\Gemini\\EnglishStudio\npython -m http.server 8082",
-        note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/EnglishStudio/"
+        path: "C:\\Gemini\\suunto-fit-analytics",
+        port: "8080",
+        command: "cd C:\\Gemini\\suunto-fit-analytics\\dashboard\npython -m uvicorn server:app --host 127.0.0.1 --port 8080 --reload",
+        note: "5173 포트 회피 준수 · http://localhost:8080 접속 (run_dashboard.bat 더블클릭 가능)"
       }
     },
     {
       id: "squadron",
       name: "Squadron",
       title: "Squadron (스쿼드론)",
-      subtitle: "이종 AI 에이전트 통합 관제 및 3계층 하이브리드 거버넌스 플랫폼",
+      subtitle: "이종 AI 에이전트 통합 관제 · Phase 4 실시간 WebSocket 웹 대시보드 & 3계층 거버넌스 플랫폼",
       category: "ai-workflow",
       categoryLabel: "AI · 자동화",
       visibility: "private",
       language: "Python",
-      techStack: ["Python 3.10+", "FastAPI", "Docker Sandbox", "OpenAI Codex CLI", "Google Antigravity", "Matrix ChatOps", "Higress Gateway"],
+      techStack: ["Python 3.10+", "FastAPI + WebSocket", "Docker Sandbox", "OpenAI Codex CLI", "Google Antigravity", "Matrix ChatOps", "31/31 Tests"],
       repoUrl: "https://github.com/schuna/Squadron",
       liveUrl: null,
       deployType: "local-server",
-      statusBadge: "Phase 3 완료 · 테스트 27/27 통과",
+      statusBadge: "Phase 4 웹 관제 대시보드 완료 · 31/31 통과",
       statusLevel: "completed",
-      progress: 90,
-      lastUpdated: "2026-10-28",
-      summary: "단일 AI 벤더 종속과 자체 리뷰 편향을 극복하기 위해 OpenAI Codex CLI(TDD 자율 구현)와 Google Antigravity(심층 아키텍처 조사 & 교차 코드 리뷰)를 페어로 구성하고, 인간 승인(HITL) 및 예산/DLP 통제를 결합한 3계층 거버넌스 시스템이에요.",
+      progress: 96,
+      lastUpdated: "2026-10-25",
+      summary: "단일 AI 벤더 종속과 자체 리뷰 편향을 극복하기 위해 OpenAI Codex CLI(TDD 자율 구현)와 Google Antigravity(심층 아키텍처 조사 & 교차 코드 리뷰)를 페어로 구성하고, 실시간 WebSocket 웹 대시보드와 예산/DLP 통제를 결합한 거버넌스 시스템이에요.",
       highlights: [
+        "최신 동기화 반영(56fee53): Phase 4 웹 컨트롤 대시보드(dashboard.html) 및 실시간 WebSocket 파이프라인 스트리밍 UI 구축 완료 (단위·통합 테스트 31/31 통과)",
         "Layer 1 거버넌스: 이원화 예산 Hard-Cap 차단기(BudgetManager) 및 민감정보 자동 마스킹(DLPFilter)",
         "Layer 2 오케스트레이션: 5단계 파이프라인, 최대 2회 자율 치유(Self-Healing) 루프, Matrix 실시간 승인 봇 데몬",
-        "Layer 3 샌드박스 & 검증: --network none 일회용 격리 Verifier, TOCTOU 해시 대조 후 git apply 및 GitHub PR 자동 생성",
-        "단위 및 E2E 테스트 27개 전항목 통과 + GitHub Actions CI 매트릭스 구축 완료"
+        "Layer 3 샌드박스 & 검증: --network none 일회용 격리 Verifier, TOCTOU 해시 대조 후 git apply 및 GitHub PR 자동 생성"
       ],
       relationNote: "CodexWorkFlow의 격리 실행·검증 루프와 ClaudeLearn의 토큰 예산 거버넌스 개념을 멀티 에이전트 아키텍처로 통합한 상위 플랫폼이에요.",
       todos: [
         { id: "sq-1", text: "로컬 Docker 샌드박스 이미지(Dockerfile.codex / verifier) 빌드 및 실전 태스크 E2E 드라이런", priority: "high", done: false },
-        { id: "sq-2", text: "Matrix #squadron-ops 실서버 계정 연결 및 승인/반려 웹훅 실전 테스트", priority: "medium", done: false },
-        { id: "sq-3", text: "FastAPI 컨트롤 플레인(8000 포트) 상태 모니터링용 경량 웹 대시보드 UI 추가 검토", priority: "low", done: false }
+        { id: "sq-2", text: "Matrix #squadron-ops 실서버 계정 연결 및 승인/반려 웹훅 실전 테스트", priority: "medium", done: false }
       ],
       localLaunch: {
         path: "C:\\Gemini\\Squadron",
         port: "8000",
         command: "cd C:\\Gemini\\Squadron\npython -m pytest tests -vv\npython -m uvicorn squadron_core.server:app --reload --port 8000",
-        note: "Python 3.10+ 환경 · FastAPI 컨트롤 플레인 기본 포트 8000"
+        note: "Python 3.10+ 환경 · http://localhost:8000 웹 관제 대시보드 접속"
       }
     },
     {
@@ -728,42 +762,6 @@ window.SCHUNA_HUB_DATA = {
         command: "cd C:\\Gemini\\SemiLearn\npython -m http.server 8000",
         note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/SemiLearn/ (로컬: 8000 포트)"
       }
-    },
-    {
-      id: "suunto-fit-analytics",
-      name: "suunto-fit-analytics",
-      title: "Suunto Fit Analytics & Dashboard",
-      subtitle: "2년 7개월(2,228 세션) Suunto 워치 운동·수면·회복·훈련부하(PMC) 초고속 파이썬 분석 대시보드",
-      category: "fitness-analytics",
-      categoryLabel: "피트니스 · 데이터",
-      visibility: "private",
-      language: "Python",
-      techStack: ["Python 3.10+", "FastAPI", "SQLite (2.8MB)", "Pure-Python FIT/GPX Parser", "Chart.js", "Leaflet Map"],
-      repoUrl: "https://github.com/schuna/suunto-fit-analytics",
-      liveUrl: null,
-      deployType: "local-server",
-      statusBadge: "대시보드 & 2,228세션 DB 구축 완료",
-      statusLevel: "completed",
-      progress: 90,
-      lastUpdated: "2026-11-07",
-      summary: "Suunto 9 Peak Pro / 5 Peak 스마트워치에서 내보낸 .fit, .gpx, 수면·회복·활동량 NDJSON 데이터를 외부 무거운 라이브러리 없이 순수 Python으로 초고속 파싱·인덱싱하고, 러닝(4,808km)·웨이트(405세션)·PMC 훈련부하를 분석하는 대시보드예요.",
-      highlights: [
-        "Pure-Python 고속 바이너리 파서(etl.py): 2,228개 운동 세션 및 954일 치 일별 생체 데이터를 2.8MB SQLite DB로 인덱싱",
-        "누적 분석 하이라이트: 러닝 853세션(4,808km, 평균 페이스 6:40/km, 최고 VO2max 52.8), 웨이트 405세션(291.2시간), 더블데이 208일",
-        "스포츠 과학 지표: 일별 훈련 부하(TSS) 기반 체력(CTL), 피로(ATL), 컨디션(TSB) PMC 차트 및 수면·회복 상관관계 분석",
-        "로컬 C:\\Gemini\\suunto-fit-analytics 클론 동기화 완료 및 원클릭 실행 스크립트(run_dashboard.bat) 지원"
-      ],
-      relationNote: "workout_coach의 세트별 중량·슈퍼세트·유산소 기록과 Suunto 워치의 심박·칼로리·수면·TSB 컨디션 지표를 연결하는 데이터 웨어하우스예요.",
-      todos: [
-        { id: "sf-2", text: "신규 Suunto Export 압축파일 드롭 시 변경분만 반영하는 증분 ETL(Incremental Indexing) 스크립트 고도화", priority: "medium", done: false },
-        { id: "sf-3", text: "workout_coach 구글 시트 데이터와 Suunto Gym 세션을 타임스탬프로 매칭하는 통합 뷰 기획", priority: "low", done: false }
-      ],
-      localLaunch: {
-        path: "C:\\Gemini\\suunto-fit-analytics",
-        port: "8080",
-        command: "cd C:\\Gemini\\suunto-fit-analytics\\dashboard\npython -m uvicorn server:app --host 127.0.0.1 --port 8080 --reload",
-        note: "5173 포트 회피 준수 · http://localhost:8080 접속 (run_dashboard.bat 더블클릭 가능)"
-      }
     }
   ],
 
@@ -772,25 +770,25 @@ window.SCHUNA_HUB_DATA = {
       repo: "15개 핵심 레포지터리 전체 (C:\\Gemini\\*)",
       localPath: "C:\\Gemini\\[15개 폴더 전체]",
       status: "ok",
-      statusLabel: "15/15 동기화 완료",
-      detail: "신규 추가된 opencity-3d(C:\\Gemini\\OpenTTD), OpenSynd(C:\\Gemini\\OpenSynd) 및 최근 업데이트된 workout_coach, EnglishStudio, SwordsMan, CrimsonCore, GoogleDriveManager까지 15개 저장소 모두 원격 GitHub 최신 커밋과 일치해요.",
-      fixCommand: "Get-ChildItem C:\\Gemini -Directory | ForEach-Object { if (Test-Path \"$($_.FullName)\\.git\") { Write-Host $_.Name; git -C $_.FullName status -s } }"
+      statusLabel: "15/15 동기화 완료 (2026-11-28)",
+      detail: "원격 커밋이 앞서 있던 Squadron(Phase 4 대시보드)과 suunto-fit-analytics(레이스 예측·SNS 인포그래픽 카드) 로컬 Pull을 완료했고, EnglishStudio(169문장), OpenSynd(이산 고도·3계층 AI), opencity-3d(모노레일·랜드마크)까지 15개 저장소 모두 100% 일치해요.",
+      fixCommand: "Get-ChildItem C:\\Gemini -Directory | ForEach-Object { if (Test-Path \"$($_.FullName)\\.git\") { Write-Host $_.Name; git -C $_.FullName status -sb } }"
     },
     {
-      repo: "opencity-3d & OpenSynd 신규 시뮬레이션 엔진",
-      localPath: "C:\\Gemini\\OpenTTD · OpenSynd",
+      repo: "EnglishStudio · OpenSynd · opencity-3d 최신 커밋 반영",
+      localPath: "C:\\Gemini\\EnglishStudio · OpenSynd · OpenTTD",
       status: "ok",
-      statusLabel: "2026-11-20 ~ 11-21 신규 반영",
-      detail: "Three.js 3D 로우폴리 도시건설 MVP(opencity-3d)와 사이버펑크 메가코프 물류·분대 전술 시뮬레이션 마스터 계획(OpenSynd)이 새롭게 추가되었어요.",
-      fixCommand: "git -C C:\\Gemini\\OpenTTD log -n 2 --oneline ; git -C C:\\Gemini\\OpenSynd log -n 2 --oneline"
+      statusLabel: "2026-11-21 ~ 11-28 업데이트 반영",
+      detail: "EnglishStudio(비즈니스·생산성·디지털 포함 총 169문장), OpenSynd(이산 고도·결정론적 Job 병합·3계층 AI 명세), opencity-3d(모노레일·교량·랜드마크·주야간·멀티세이브)의 최신 상태가 허브에 반영되었어요.",
+      fixCommand: "foreach ($d in @('EnglishStudio','OpenSynd','OpenTTD')) { Write-Host \"=== $d ===\"; git -C \"C:\\Gemini\\$d\" log -n 2 --oneline }"
     },
     {
-      repo: "workout_coach · EnglishStudio · SwordsMan · CrimsonCore · GoogleDriveManager",
-      localPath: "C:\\Gemini\\[5개 업데이트 저장소]",
+      repo: "Squadron & suunto-fit-analytics 원격 커밋 로컬 Pull 완료",
+      localPath: "C:\\Gemini\\Squadron · suunto-fit-analytics",
       status: "ok",
-      statusLabel: "2026-11-19 ~ 11-21 최신 커밋 반영",
-      detail: "workout_coach(유산소/러닝머신 추가), EnglishStudio(10개 카테고리 132문장 확장), SwordsMan(세로/가로 풀 뷰포트 오토핏), CrimsonCore(12챕터·Save v3 통합), GoogleDriveManager(Inbox 영구 제외 탭) 업데이트가 모두 반영되었어요.",
-      fixCommand: "foreach ($d in @('workout_coach','EnglishStudio','SwordsMan','CrimsonCore','GoogleDriveManager')) { Write-Host \"=== $d ===\"; git -C \"C:\\Gemini\\$d\" log -n 1 --oneline }"
+      statusLabel: "Fast-Forward Pull 완료",
+      detail: "Squadron Phase 4 실시간 WebSocket 웹 대시보드(56fee53, 31/31 테스트)와 suunto-fit-analytics 레이스 예측·Jack Daniels 5대 페이스·1080×1350 SNS 인포그래픽 카드 생성기(802cf08)를 로컬에 동기화했어요.",
+      fixCommand: "git -C C:\\Gemini\\Squadron log -n 2 --oneline ; git -C C:\\Gemini\\suunto-fit-analytics log -n 2 --oneline"
     },
     {
       repo: "웹앱 3종 정적 빌드 재배포 원클릭 스크립트",
