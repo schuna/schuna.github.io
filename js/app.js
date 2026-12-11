@@ -149,6 +149,8 @@
       case "crimson-core":
       case "game-engine":
         return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" x2="19" y1="19" y2="13"/><line x1="16" x2="20" y1="16" y2="20"/><line x1="19" x2="21" y1="21" y2="19"/></svg>`;
+      case "git-manager":
+        return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>`;
       case "google-drive-manager":
         return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>`;
       case "english-studio":
@@ -704,7 +706,7 @@
               <!-- Title (title-1 18px/600) & Subtitle -->
               <div class="flex items-start gap-3">
                 <div class="asset-avatar">
-                  ${getAssetIcon(repo.id in { "opencity-3d": 1, "open-synd": 1, "swords-man": 1, "crimson-core": 1, "google-drive-manager": 1, "english-studio": 1, "workout-coach": 1, "regex-learn": 1, "docker-learn": 1, "dfe-learn": 1, "semi-learn": 1 } ? repo.id : repo.category)}
+                  ${getAssetIcon(repo.id in { "git-manager": 1, "opencity-3d": 1, "open-synd": 1, "swords-man": 1, "crimson-core": 1, "google-drive-manager": 1, "english-studio": 1, "workout-coach": 1, "regex-learn": 1, "docker-learn": 1, "dfe-learn": 1, "semi-learn": 1 } ? repo.id : repo.category)}
                 </div>
                 <div class="min-w-0 flex-1">
                   <h3 class="typo-title-1" style="color: var(--grey-900);">
