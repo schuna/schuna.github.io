@@ -5,3 +5,8 @@ node_modules/
 .idea/
 
 downloads/
+
+# Code Graph DB
+code_graph.db
+code_graph.db-wal
+code_graph.db-shm
