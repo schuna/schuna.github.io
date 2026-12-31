@@ -580,6 +580,118 @@ input:focus-visible {
   gap: 8px;
 }
 
+/* Dedicated YumTrack Bento Showcase Tile */
+.bento-yumtrack-card {
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .bento-yumtrack-card {
+    grid-template-columns: 1.25fr 0.95fr;
+    padding: 32px;
+    min-height: 330px;
+  }
+}
+
+.yumtrack-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.yumtrack-visual {
+  background: var(--canvas);
+  border: 1px solid var(--hairline-soft);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.yumtrack-ring-box {
+  position: relative;
+  width: 156px;
+  height: 156px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yumtrack-ring-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.yumtrack-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+}
+
+.yumtrack-grade {
+  font-size: 11px;
+  font-weight: 700;
+  color: #059669;
+  letter-spacing: 0.02em;
+}
+
+.yumtrack-kcal {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--ink-primary);
+}
+
+.yumtrack-unit {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.yumtrack-macros {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.yumtrack-macro-bar {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  display: flex;
+  gap: 2px;
+}
+
+.yumtrack-macro-legend {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
 /* Image Fallback Tile */
 .img-fallback {
   display: flex;
