@@ -1,35 +1,52 @@
 /**
- * Schuna Engineering & Project Command Center - Master Data (v3.4)
- * 16 Core Repositories (All synced in C:\Gemini\*),
- * 7 Live Web Apps Showcase, Category Ecosystem & Actionable To-Do Tracking
+ * Schuna Engineering & Project Command Center - Master Data (v4.1)
+ * 20 Core Repositories (All synced in C:\Gemini\*),
+ * 8 Live Web Apps Showcase, Category Ecosystem & Actionable To-Do Tracking
  */
 
 window.SCHUNA_HUB_DATA = {
   profile: {
     username: "schuna",
     title: "Schuna Engineering & Project Hub",
-    subtitle: "AI 에이전트 거버넌스 · 2D/3D 게임 & 시뮬레이션 엔진 · 반도체 SI · 인터랙티브 러닝 · 피트니스 애널리틱스",
-    bio: "멀티 에이전트 오케스트레이션 및 클라우드·저장소 자동화(GitManager, Squadron, CodexWorkFlow, ClaudeLearn, GoogleDriveManager), 2D 무협 액션 RPG 및 3D 도시·사이버펑크 경영 시뮬레이션 엔진(SwordsMan, CrimsonCore, opencity-3d, OpenSynd), 반도체 신호 무결성 시뮬레이션(DfeLearn, SemiLearn), 인메모리 실습 및 어학 스튜디오(EnglishStudio, RegexLearn, DockerLearn), 그리고 웨이트·유산소·웨어러블 데이터 파이프라인(workout_coach, suunto-fit-analytics)까지 16개 핵심 프로젝트를 통합 관리해요.",
+    subtitle: "AI 에이전트 · MCP 서버 · 2D/3D 게임 & 시뮬레이션 엔진 · 반도체 SI · 인터랙티브 러닝 · 피트니스·식단 애널리틱스",
+    bio: "멀티 에이전트 오케스트레이션 및 MCP·자동화(sqlite_code_graph_poc, sysmon-mcp, MaxStudio, GitManager, Squadron, CodexWorkFlow, ClaudeLearn, GoogleDriveManager), 2D 무협 액션 RPG 및 3D 도시·사이버펑크 경영 시뮬레이션 엔진(SwordsMan, CrimsonCore, opencity-3d, OpenSynd), 반도체 신호 무결성 시뮬레이션(DfeLearn, SemiLearn), 인메모리 실습 및 어학 스튜디오(EnglishStudio, RegexLearn, DockerLearn), 그리고 식단·웨이트·웨어러블 데이터 파이프라인(yumtrack, workout_coach, suunto-fit-analytics)까지 20개 핵심 프로젝트를 통합 관리해요.",
     githubUrl: "https://github.com/schuna",
     pagesUrl: "https://schuna.github.io/",
-    lastInspected: "2026-12-11",
+    lastInspected: "2027-01-01",
     localRuleNote: "로컬 개발 환경 규칙: Node.js v14.15.1 호환 유지 · 5173 포트 충돌 회피 (대체 포트: 5188 / 3200 / 8080 / 8000)"
   },
 
   liveWebApps: [
     {
+      id: "yumtrack",
+      repoName: "yumtrack",
+      name: "YumTrack (식단 관리 인포그래픽 대시보드)",
+      subtitle: "Google Sheets Apps Script 연동 · 칼로리·단백질 듀얼 링 게이지 · 주간 리포트 · 테이크아웃 추천",
+      badge: "식단 인포그래픽",
+      tech: "React 19 · TypeScript · Tailwind v4 · Recharts · Apps Script",
+      url: "https://schuna.github.io/yumtrack/",
+      repoUrl: "https://github.com/schuna/yumtrack",
+      description: "비공개 Google Sheets의 식단 관리 데이터를 Apps Script 웹 앱으로 실시간 조회해 일간 칼로리·단백질 듀얼 링, 주간 리포트, 테이크아웃 추천을 보여주는 정적 대시보드예요.",
+      keyPoints: [
+        "일간 인포그래픽: 칼로리·단백질 듀얼 링 게이지, 탄·단·지(CPF) 칼로리 비율, 끼니별 에너지 플로우 및 식사 타임라인",
+        "주간 리포트: 월~일 / 최근 7일 전환, 전주 대비(WoW) 증감, 주간 밸런스 등급(A+~C), 7일 기록 스트립 및 자동 코칭 인사이트",
+        "프라이버시 설계 & 테이크아웃 추천: 데모 데이터만 공개 저장소에 두고 본인 배포 ID는 브라우저 localStorage에만 저장"
+      ],
+      accent: "emerald"
+    },
+    {
       id: "english-studio",
       repoName: "EnglishStudio",
       name: "EnglishStudio (미디어 & 비즈니스·실전 영어 스튜디오)",
-      subtitle: "Google Sheets Apps Script 연동 · 플래시카드 홈 · AI 음성 스피킹(STT) · 유연 채점 타이핑",
-      badge: "실전 영어 · 시트 연동",
+      subtitle: "장문 독해 모드(Passages 시트) · Google Sheets 연동 · 플래시카드 홈 · AI 음성 스피킹(STT)",
+      badge: "실전 영어 · 장문 독해",
       tech: "HTML5 · Google Apps Script · OKLCH Theme · Web Speech API (STT/TTS)",
       url: "https://schuna.github.io/EnglishStudio/",
       repoUrl: "https://github.com/schuna/EnglishStudio",
-      description: "문장 데이터를 Google Sheets Apps Script(apps-script/Code.gs)로 이관하고 시트 연결 메뉴와 3D 플래시카드 홈을 기본 화면으로 개편해 타이핑·음성 스피킹(STT)으로 복습하는 스튜디오예요.",
+      description: "Google Sheets Apps Script(apps-script/Code.gs) 기반으로 Sentences·Passages 탭을 연동해 3D 플래시카드 홈, 타이핑 Diff, 음성 스피킹(STT), 장문 독해를 모두 지원하는 어학 스튜디오예요.",
       keyPoints: [
-        "2026-12-05 업데이트: Google Sheets Apps Script(Sentences 탭 GET/POST, API_TOKEN 선택 보호) 이관 및 시트 연결 메뉴 구축",
-        "3D 회전 플래시카드 기본 홈 화면 개편, 원어민 TTS 속도 조절(0.8x~1.2x), 셔플, 북마크 및 라이트/다크 테마 지원",
+        "2026-12-12 업데이트: 장문 독해 모드, Passages 시트 연동, 4단계 Google Sheets 등록 가이드를 정식 배포",
+        "3D 회전 플래시카드 기본 홈 화면, 원어민 TTS 속도 조절(0.8x~1.2x), 셔플, 북마크 및 라이트/다크 테마 지원",
         "단어별 Diff 비교 유연 채점 타이핑 연습과 Web Speech API 마이크 실시간 발음 정확도(STT) 채점"
       ],
       accent: "indigo"
@@ -55,16 +72,16 @@ window.SCHUNA_HUB_DATA = {
       id: "workout-coach",
       repoName: "workout_coach",
       name: "Workout Coach",
-      subtitle: "AI 주간 추천 루틴 연동 · 웨이트 슈퍼세트 · 유산소 트래킹 · 구글 시트 PWA v4",
+      subtitle: "4탭 UI 단순화 · 인바디(신체 측정 기록) 양방향 연동 · AI 주간 추천 루틴 · PWA",
       badge: "피트니스 PWA",
-      tech: "HTML5 · Vanilla JS · PWA v4 · Google Sheets Apps Script",
+      tech: "HTML5 · Vanilla JS · PWA · Google Sheets Apps Script",
       url: "https://schuna.github.io/workout_coach/",
       repoUrl: "https://github.com/schuna/workout_coach",
-      description: "체육관 현장에서 스마트폰으로 바로 쓰는 웨이트 & 유산소 트레이닝 PWA예요. Google Sheets의 주간 추천 루틴 연동, 2~3종목 슈퍼세트, 러닝머신 기록, 오프라인 캐싱을 지원해요.",
+      description: "체육관 현장에서 스마트폰으로 바로 쓰는 웨이트·유산소·인바디 통합 트레이닝 PWA예요. 4탭 단순화 UI와 Google Sheets 인바디·주간 추천 루틴 양방향 연동을 지원해요.",
       keyPoints: [
-        "2026-11-29 업데이트: 추천 탭 신설 및 Google Sheets 주간 추천 루틴 연동(다중 주차·요일 필터·일괄 담기·완료 배지·오프라인 캐시)",
-        "운동 선택 바구니(Dock) 기반 2~3종목 슈퍼세트 진행, 유산소/러닝머신 트래킹 및 지난 기록 원터치 불러오기",
-        "절대시간 휴식 카운트다운 타이머, 화면 꺼짐 방지(Wake Lock), 최근 10주 잔디 히트맵, PWA v4 오프라인 지원"
+        "2026-12-28 업데이트: 4탭(추천·운동·통계·설정) 단순화 및 Google Sheets 신체 측정 기록(인바디) 양방향 연동·SVG 추이 차트 추가",
+        "AI 주간 추천 루틴 연동(다중 주차·요일 필터·일괄 담기·완료 배지), 2~3종목 슈퍼세트 및 유산소/러닝머신 트래킹",
+        "절대시간 휴식 카운트다운 타이머, 화면 꺼짐 방지(Wake Lock), 최근 10주 잔디 히트맵 및 오프라인 캐싱"
       ],
       accent: "rose"
     },
@@ -145,16 +162,16 @@ window.SCHUNA_HUB_DATA = {
       shortName: "전체",
       icon: "layers",
       color: "indigo",
-      description: "16개 핵심 레포지터리 전체 현황과 할 일 요약"
+      description: "20개 핵심 레포지터리 전체 현황과 할 일 요약"
     },
     {
       id: "ai-workflow",
-      name: "AI 에이전트 & 클라우드 자동화",
-      shortName: "AI · 자동화",
+      name: "AI 에이전트 · MCP & 자동화",
+      shortName: "AI · MCP · 자동화",
       icon: "cpu",
       color: "violet",
-      description: "멀티 에이전트 거버넌스(Squadron, CodexWorkFlow, ClaudeLearn), GitHub 저장소 감사(GitManager), Google Drive 시맨틱 분류(GoogleDriveManager)",
-      synergy: "ClaudeLearn(토큰 압축)과 CodexWorkFlow(작업 단위 검증)가 Squadron(Phase 4 실시간 WebSocket 관제)으로 통합되고, GitManager(AI 저장소 감사·백업)와 GoogleDriveManager(클라우드 문서 자동 분류)로 개발 자산 전체를 관리해요."
+      description: "코드 그래프 MCP(sqlite_code_graph_poc), 폐쇄망 Go 시스템 모니터(sysmon-mcp), Windows 최적화(MaxStudio), 저장소 감사(GitManager), 멀티 에이전트 관제(Squadron, CodexWorkFlow, ClaudeLearn, GoogleDriveManager)",
+      synergy: "SQLite FTS5 코드 그래프(sqlite_code_graph_poc)와 Go 단일 바이너리 모니터링(sysmon-mcp) MCP 서버를 구축하고, 멀티 에이전트 거버넌스(Squadron·CodexWorkFlow·ClaudeLearn), 저장소 감사(GitManager), PC/클라우드 자동화(MaxStudio·GoogleDriveManager)까지 연결해요."
     },
     {
       id: "game-engine",
@@ -171,8 +188,8 @@ window.SCHUNA_HUB_DATA = {
       shortName: "SW · 어학 학습",
       icon: "terminal",
       color: "emerald",
-      description: "백엔드 서버 없이 브라우저에서 동작하는 Google Sheets 연동 영어 스튜디오(EnglishStudio), 정규식 디버거(RegexLearn), 가상 도커(DockerLearn)",
-      synergy: "Google Sheets Apps Script와 연동되는 플래시카드·STT 영어 스튜디오(EnglishStudio), AST 트레이서(RegexLearn), 인메모리 가상 도커 엔진(DockerLearn) 모두 클라이언트 웹앱으로 즉시 실습할 수 있어요."
+      description: "Google Sheets 연동·장문 독해 모드를 지원하는 영어 스튜디오(EnglishStudio), 정규식 디버거(RegexLearn), 가상 도커(DockerLearn)",
+      synergy: "Passages 시트 장문 독해와 STT/TTS를 결합한 영어 스튜디오(EnglishStudio), AST 트레이서(RegexLearn), 인메모리 가상 도커 엔진(DockerLearn) 모두 클라이언트 웹앱으로 즉시 실습할 수 있어요."
     },
     {
       id: "semiconductor",
@@ -185,60 +202,96 @@ window.SCHUNA_HUB_DATA = {
     },
     {
       id: "fitness-analytics",
-      name: "피트니스 & 스포츠 데이터",
-      shortName: "피트니스 · 데이터",
+      name: "피트니스 · 식단 & 스포츠 데이터",
+      shortName: "피트니스 · 식단",
       icon: "activity",
       color: "rose",
-      description: "AI 주간 추천 루틴과 유산소를 지원하는 모바일 코치(workout_coach)와 레이스 예측·SNS 카드 생성기를 탑재한 Suunto 대시보드(suunto-fit-analytics)",
-      synergy: "workout_coach의 AI 주간 추천 루틴·웨이트·유산소 기록(Google Sheets)과 Suunto 워치의 심박·회복·Jack Daniels 훈련 페이스·인포그래픽 카드를 결합해 훈련과 기록 공유를 완성해요."
+      description: "식단 인포그래픽 대시보드(yumtrack), 인바디 연동 모바일 코치(workout_coach), 레이스 예측·SNS 카드 생성기를 탑재한 Suunto 대시보드(suunto-fit-analytics)",
+      synergy: "yumtrack의 일간/주간 식단·칼로리·단백질 데이터, workout_coach의 웨이트·유산소·인바디(신체 측정 기록), suunto-fit-analytics의 심박·회복·Jack Daniels 훈련 페이스를 하나로 잇는 개인 건강 파이프라인이에요."
     }
   ],
 
   ecosystemFlows: [
     {
-      track: "AI Governance & Cloud Automation",
-      badge: "AI 오케스트레이션 & 자동화",
+      track: "AI Governance, MCP & Automation",
+      badge: "AI · MCP · 환경 자동화",
       color: "violet",
-      nodes: ["GitManager", "ClaudeLearn", "CodexWorkFlow", "Squadron", "GoogleDriveManager"],
-      summary: "단일 에이전트 토큰 절감(ClaudeLearn·CodexWorkFlow)과 실시간 멀티 에이전트 웹 관제(Squadron), GitHub 저장소 AI 감사·백업(GitManager), Google Drive 시맨틱 자동 분류(GoogleDriveManager)까지 생태계 전반을 자동화해요."
+      nodes: ["sqlite_code_graph_poc", "sysmon-mcp", "MaxStudio", "GitManager", "ClaudeLearn", "CodexWorkFlow", "Squadron", "GoogleDriveManager"],
+      summary: "저토큰 코드 그래프 MCP(sqlite_code_graph_poc)와 Go 폐쇄망 모니터 MCP(sysmon-mcp), 멀티 에이전트 거버넌스(Squadron·CodexWorkFlow·ClaudeLearn), 저장소·클라우드·PC 환경 자동화(GitManager·GoogleDriveManager·MaxStudio)로 이어져요."
     },
     {
       track: "2D/3D Game Engines & Interactive Simulators",
       badge: "게임 엔진 & 웹 시뮬레이터 9종",
       color: "amber",
       nodes: ["OpenSynd", "opencity-3d", "SwordsMan", "CrimsonCore", "EnglishStudio", "RegexLearn", "DockerLearn", "SemiLearn", "DfeLearn"],
-      summary: "Phase 1-C 수직 슬라이스를 통과한 OpenSynd, 모노레일·주야간을 지원하는 opencity-3d, 2D 무협 RPG(SwordsMan·CrimsonCore)와 Google Sheets 연동 EnglishStudio 등 5종의 학습 웹앱이 연결돼요."
+      summary: "Phase 1-C 수직 슬라이스를 통과한 OpenSynd, 모노레일·주야간을 지원하는 opencity-3d, 2D 무협 RPG(SwordsMan·CrimsonCore)와 장문 독해 모드를 추가한 EnglishStudio 등 5종의 학습 웹앱이 연결돼요."
     },
     {
-      track: "Quantified-Self Fitness Track",
-      badge: "스포츠 데이터 파이프라인",
+      track: "Quantified-Self Fitness & Nutrition Track",
+      badge: "피트니스 · 식단 · 웨어러블 파이프라인",
       color: "rose",
-      nodes: ["workout_coach", "suunto-fit-analytics"],
-      summary: "AI 주간 추천 루틴·웨이트 슈퍼세트·유산소를 지원하는 PWA v4 코치와 Jack Daniels 훈련 페이스·레이스 예측·1080×1350 SNS 인포그래픽 카드를 지원하는 Suunto 대시보드가 상호 보완해요."
+      nodes: ["yumtrack", "workout_coach", "suunto-fit-analytics"],
+      summary: "식단 인포그래픽 대시보드(yumtrack), 4탭 UI·인바디·AI 주간 추천 루틴을 지원하는 PWA 코치(workout_coach), 레이스 예측·1080×1350 SNS 카드를 생성하는 Suunto 분석 대시보드가 3축으로 맞물려요."
     }
   ],
 
   repositories: [
+    {
+      id: "yumtrack",
+      name: "yumtrack",
+      title: "YumTrack (식단 관리 인포그래픽 대시보드)",
+      subtitle: "Google Sheets Apps Script 실시간 조회 · 칼로리/단백질 듀얼 링 · 주간 리포트 · 테이크아웃 추천",
+      category: "fitness-analytics",
+      categoryLabel: "피트니스 · 식단",
+      visibility: "public",
+      language: "TypeScript",
+      techStack: ["React 19", "TypeScript 5.8", "Vite 6", "Tailwind CSS v4", "Recharts", "Vitest", "Google Apps Script"],
+      repoUrl: "https://github.com/schuna/yumtrack",
+      liveUrl: "https://schuna.github.io/yumtrack/",
+      liveStatus: "live",
+      deployType: "static-webapp",
+      statusBadge: "v1.0 프로덕션 배포 중 (Live)",
+      statusLevel: "completed",
+      progress: 96,
+      lastUpdated: "2027-01-01",
+      summary: "비공개 Google Sheets(식단 관리)의 데이터를 Google Apps Script 웹 앱으로 실시간 조회해 GitHub Pages에서 인포그래픽 형태로 시각화하는 정적 대시보드예요. 공개 저장소에는 가상 데모 데이터만 담아 프라이버시를 지켜요.",
+      highlights: [
+        "일간 인포그래픽: 칼로리·단백질 듀얼 링 게이지, 탄·단·지(CPF) 칼로리 비율 비교, 잔여 예산 코칭, 끼니별 에너지 플로우 및 식사 타임라인",
+        "주간 리포트: 월~일 / 최근 7일 전환, 전주 대비(WoW) 증감, 주간 밸런스 등급(A+/A/B/C), 7일 기록 스트립 및 자동 코칭 인사이트",
+        "테이크아웃 추천: 잔여 칼로리 이내 자동 필터, 단백질 밀도·고단백·저칼로리 정렬, 카테고리 필터 및 추가 시뮬레이션 트레이",
+        "프라이버시 보안 설계: 개인 배포 ID(AKfycb...)를 브라우저 localStorage에만 저장하고 선택 보안 토큰(API_TOKEN) 및 #key= 원클릭 북마크 지원"
+      ],
+      relationNote: "workout_coach(웨이트·유산소·인바디) 및 suunto-fit-analytics(심박·회복·훈련 부하)와 함께 개인 건강 데이터 3축을 완성해요.",
+      todos: [
+        { id: "yt-1", text: "workout_coach 인바디 체중·기초대사량 변화와 주간 평균 섭취 칼로리 연계 목표선 검토", priority: "low", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\yumtrack",
+        port: "Live / 5188",
+        command: "cd C:\\Gemini\\yumtrack\nnpm test\nnpm run dev",
+        note: "온라인 배포본 즉시 사용 가능: https://schuna.github.io/yumtrack/ (로컬: 5188 포트)"
+      }
+    },
     {
       id: "git-manager",
       name: "GitManager",
       title: "GitManager (AI GitHub 레포지터리 감사·통폐합 대시보드)",
       subtitle: "경량 GitHub API 스캔 · 3중 하이브리드 AI 브릿지 · Clean-Slate 통합 · git bundle 무결성 잠금 대시보드",
       category: "ai-workflow",
-      categoryLabel: "AI · 자동화",
+      categoryLabel: "AI · MCP · 자동화",
       visibility: "private",
       language: "Python",
       techStack: ["Python 3.10+", "FastAPI", "GitHub REST API / gh CLI", "Hybrid AI Bridge", "git bundle verify"],
       repoUrl: "https://github.com/schuna/GitManager",
       liveUrl: null,
       deployType: "local-server",
-      statusBadge: "22개 활성 저장소 재스캔 & 유지 확정",
+      statusBadge: "2027-01-01 전체 저장소 재스캔 & 동기화 완료",
       statusLevel: "completed",
-      progress: 96,
-      lastUpdated: "2026-12-11",
+      progress: 97,
+      lastUpdated: "2027-01-01",
       summary: "파편화된 GitHub 원격 저장소를 경량 API 스캔으로 감사해 통합·유지·아카이브·삭제로 분류하고, 3단계 안전 백업과 git bundle verify 무결성 잠금으로 안전하게 정리하는 Python FastAPI 기반 로컬 웹 대시보드예요.",
       highlights: [
-        "2026-12-11 재스캔 완료(fcf9e65, fe64b1a): 전체 22개 활성 레포지터리 감사 번들을 최신화하고 모두 유지(keep) 대상으로 확정",
+        "2027-01-01 재스캔 완료(066cd9b): 신규 저장소(yumtrack, MaxStudio, sqlite_code_graph_poc, sysmon-mcp) 포함 전체 GitHub 저장소 감사 번들 최신화",
         "1차 경량 스캐너(core/github_scanner.py): 전체 Clone 없이 REST API와 gh CLI로 메타데이터·언어 비율·파일 트리·엔트리포인트 수집",
         "하이브리드 AI 브릿지(core/ai_bridge.py): Google AI Studio API 자동 호출, Antigravity IDE 파일 브릿지, 클립보드 3가지 연동 모드 지원",
         "3단계 안전 백업 & 무결성 잠금(core/backup_manager.py): .bundle + .zip 백업 생성 및 git bundle verify 검증 통과 시에만 원격 변경 잠금 해제"
@@ -255,33 +308,137 @@ window.SCHUNA_HUB_DATA = {
       }
     },
     {
+      id: "max-studio",
+      name: "MaxStudio",
+      title: "MaxStudio (Windows 10 Pro 경량 최적화 & 프로세스 가드)",
+      subtitle: "MacBookPro11,1 · Samsung 500R5L 최적화 스크립트 · fnm/uv/Go 툴체인 · CLI 프로세스 가드 리포터",
+      category: "ai-workflow",
+      categoryLabel: "AI · MCP · 자동화",
+      visibility: "private",
+      language: "PowerShell",
+      techStack: ["PowerShell", "winget", "fnm (Node 22/14)", "uv (Python 3.10)", "Go Toolchain", "HTML/JSON Reports"],
+      repoUrl: "https://github.com/schuna/MaxStudio",
+      liveUrl: null,
+      deployType: "local-app",
+      statusBadge: "프로세스 가드 리포터 & 기종별 스크립트 완료",
+      statusLevel: "completed",
+      progress: 95,
+      lastUpdated: "2026-12-26",
+      summary: "저사양 Windows 10 Pro 노트북(MacBookPro11,1 BootCamp 및 Samsung 500R5L)을 경량 개발 환경으로 최적화하고, 레거시 도구·과부하 서비스를 정리하며 상시 프로세스를 감시·리포팅하는 PowerShell 자동화 모음이에요.",
+      highlights: [
+        "2026-12-26 업데이트(5e7a1f5): 규칙 기반 CLI 프로세스 가드(scripts/05-process-guard.ps1, process-rules.json) 및 HTML/JSON 최적화 리포트 추가",
+        "기종별 맞춤 최적화: MacBookPro11,1(macOS 83.82GB APFS 파티션 보존) 및 Samsung 500R5L 전용 정리·서비스 토글 스크립트 제공",
+        "현대적 경량 개발 툴체인: fnm(Node 22 LTS 기본 + 14.15.1 병행), uv(Python 3.10), Go 툴체인 자동 구성 및 stale PATH 정리",
+        "안전 백업·유지보수: PATH/Run 레지스트리 자동 백업 및 월간 점검용 04-maintenance.ps1(-CheckOnly) 지원"
+      ],
+      relationNote: "로컬 개발 머신의 Node/Python/Go 툴체인과 리소스 여유를 안정적으로 유지해 모든 프로젝트 빌드 환경을 뒷받침해요.",
+      todos: [
+        { id: "ms-1", text: "로컬 미추적 스크립트 scripts/05-admin-upgrade-and-clean.ps1 검토 후 커밋 또는 정리 여부 결정", priority: "low", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\MaxStudio",
+        port: "PowerShell CLI",
+        command: "cd C:\\Gemini\\MaxStudio\npowershell -ExecutionPolicy Bypass -File .\\scripts\\04-maintenance.ps1 -CheckOnly",
+        note: "관리자 작업 스크립트는 실행 전 관리자 PowerShell 확인 필요"
+      }
+    },
+    {
+      id: "sqlite-code-graph-poc",
+      name: "sqlite_code_graph_poc",
+      title: "SQLite Code Graph PoC (저토큰 코드 그래프 MCP)",
+      subtitle: "SQLite FTS5 · Python AST + tree-sitter(TS/JS/C#/Go) · Gemini PR 리뷰 정제 · 멀티 프로젝트 FastMCP 서버",
+      category: "ai-workflow",
+      categoryLabel: "AI · MCP · 자동화",
+      visibility: "private",
+      language: "Python",
+      techStack: ["Python 3.10+", "SQLite (FTS5)", "tree-sitter", "FastMCP", "Gemini Structured Outputs", "GitHub Actions"],
+      repoUrl: "https://github.com/schuna/sqlite_code_graph_poc",
+      liveUrl: null,
+      deployType: "local-server",
+      statusBadge: "TS/JS/C#/Go 어댑터 & 포트폴리오 롤아웃 완료",
+      statusLevel: "completed",
+      progress: 96,
+      lastUpdated: "2026-12-25",
+      summary: "별도 DB 서버 없이 SQLite(FTS5)와 Python AST, 선택적 tree-sitter 파서로 코드 심볼 그래프와 PR 리뷰 규칙을 저장해 AI 에이전트가 최소 토큰으로 탐색·수정·리뷰할 수 있게 해주는 멀티 프로젝트 FastMCP 서버예요.",
+      highlights: [
+        "멀티 언어가동: Python 기본 AST 인덱싱 + 선택적 tree-sitter 어댑터로 TypeScript/JS/TSX/JSX(ts_js_parser.py) 및 C#/Go(cs_go_parser.py) 지원",
+        "Gemini PR 리뷰 정제(sync_github_reviews.py): GitHub PR 인라인 코멘트를 gemini-3.5-flash-lite Structured Outputs로 재사용 규칙화",
+        "FastMCP 5종 툴 제공: index_project, search_symbols, get_impact_subgraph, get_review_rules, read_code_slice_tool로 서버 1개 멀티 프로젝트 전환",
+        "C:\\Gemini 21/23 저장소 일괄 적용 완료 및 5종의 마일스톤 HTML 시각화 보고서(docs/) 수록"
+      ],
+      relationNote: "현재 워크스페이스 전반에 생성된 code_graph.db 인덱스를 구동하며, AI 에이전트의 컨텍스트 토큰 효율을 극대화하는 핵심 인프라예요.",
+      todos: [
+        { id: "cg-1", text: "신규 추가 저장소(yumtrack, MaxStudio 등) code_graph.db 증분 인덱싱 및 리뷰 규칙 적재 확대", priority: "low", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\sqlite_code_graph_poc",
+        port: "MCP (stdio)",
+        command: "cd C:\\Gemini\\sqlite_code_graph_poc\npython indexer.py --repo . --db code_graph.db\npython mcp_server.py",
+        note: "Python은 외부 패키지 없이 인덱싱 가능 · MCP 서버 실행 시 pip install -e \".[mcp]\""
+      }
+    },
+    {
+      id: "sysmon-mcp",
+      name: "sysmon-mcp",
+      title: "sysmon-mcp (v0.2.0 폐쇄망 시스템 모니터링 MCP)",
+      subtitle: "Go 표준 라이브러리 단일 정적 바이너리 · Streamable HTTP TLS/Bearer · 2단계 승인 액션 · CycloneDX SBOM",
+      category: "ai-workflow",
+      categoryLabel: "AI · MCP · 자동화",
+      visibility: "private",
+      language: "Go",
+      techStack: ["Go (Stdlib Only)", "CGO_ENABLED=0", "Streamable HTTP", "Windows SCM / systemd", "JSONL Audit Log", "CycloneDX 1.5 SBOM"],
+      repoUrl: "https://github.com/schuna/sysmon-mcp",
+      liveUrl: null,
+      deployType: "local-server",
+      statusBadge: "v0.2.0 보안 하드닝 & 오프라인 번들 완료",
+      statusLevel: "completed",
+      progress: 98,
+      lastUpdated: "2026-12-25",
+      summary: "폐쇄망 Windows/Linux 환경을 위해 외부 의존성 0개 Go 표준 라이브러리만으로 만든 단일 정적 바이너리 시스템 모니터링 MCP 서버예요. 오프라인 크로스 컴파일과 엔터프라이즈 보안 격리에 최적화돼 있어요.",
+      highlights: [
+        "읽기 전용 모니터링 코어 7+1종: CPU(코어별/링버퍼), 메모리(cgroup v2), 디스크, 64비트 네트워크 델타, 프로세스(StartKey 재사용 방지), 임계치 알림, 배터리",
+        "Phase 4 보안 하드닝: Streamable HTTP(POST /mcp, TLS + Bearer 강제, DNS Rebinding 차단), 2단계 승인 기반 액션(TTL 180초 1회용 토큰, TOCTOU 검증)",
+        "완전한 JSONL 감사 로그 & OS 서비스 모드: 자동 회전·민감정보 마스킹([REDACTED]), Windows SCM 순수 Go 핸들러 및 Linux systemd 지원",
+        "오프라인 반입 번들(dist/): win/linux(amd64/arm64) 정적 바이너리 3종, SHA256SUMS.txt, CycloneDX 1.5 SBOM 및 보안 심의 문서 완비"
+      ],
+      relationNote: "로컬 에이전트가 호스트 CPU·메모리·디스크·프로세스 상태를 안전하게 점검할 때 사용하는 핵심 시스템 관측 MCP 서버예요.",
+      todos: [
+        { id: "smcp-1", text: "사내 폐쇄망 반입 환경에서 코드 서명 인증서 적용 빌드 및 Windows SCM 실서비스 등록 점검", priority: "low", done: false }
+      ],
+      localLaunch: {
+        path: "C:\\Gemini\\sysmon-mcp",
+        port: "MCP / 8443",
+        command: "cd C:\\Gemini\\sysmon-mcp\ngo test -v ./...\n.\\scripts\\build-offline.ps1",
+        note: "외부 의존성 0개 Go 표준 라이브러리 · 기본 stdio 및 루프백 HTTP 8443"
+      }
+    },
+    {
       id: "english-studio",
       name: "EnglishStudio",
       title: "EnglishStudio (미디어 & 비즈니스·실전 영어 스튜디오)",
-      subtitle: "Google Sheets Apps Script 연동 · 3D 플래시카드 홈 · AI 음성 스피킹(STT) · 유연 채점 타이핑 웹앱",
+      subtitle: "장문 독해 모드(Passages 시트) · Google Sheets 연동 · 3D 플래시카드 홈 · AI 음성 스피킹(STT)",
       category: "sw-learning",
       categoryLabel: "SW · 어학 학습",
       visibility: "public",
       language: "HTML",
-      techStack: ["HTML5 / JS", "Google Apps Script", "OKLCH Adaptive Theme", "Web Speech API (STT/TTS)", "3D CSS Flip"],
+      techStack: ["HTML5 / JS", "Google Apps Script", "OKLCH Adaptive Theme", "Web Speech API (STT/TTS)", "Long-Passage Reader"],
       repoUrl: "https://github.com/schuna/EnglishStudio",
       liveUrl: "https://schuna.github.io/EnglishStudio/",
       liveStatus: "live",
       deployType: "static-webapp",
-      statusBadge: "Google Sheets 연동 & 플래시카드 홈 개편 · Live",
+      statusBadge: "장문 독해 모드 & Passages 시트 연동 · Live",
       statusLevel: "completed",
       progress: 99,
-      lastUpdated: "2026-12-05",
-      summary: "기존 정적 문장 데이터를 Google Sheets Apps Script(apps-script/Code.gs) 백엔드로 이관하고 시트 연결 메뉴와 3D 플래시카드 홈을 기본 화면으로 개편해, 타이핑·실시간 음성 발화 인식(STT)·플래시카드로 입체 복습하는 웹앱이에요.",
+      lastUpdated: "2026-12-12",
+      summary: "Google Sheets Apps Script(apps-script/Code.gs) 기반으로 문장(Sentences)과 장문(Passages) 탭을 연동해 3D 플래시카드 홈, 타이핑 Diff, 음성 스피킹(STT), 장문 독해 모드를 제공하는 어학 스튜디오예요.",
       highlights: [
-        "2026-12-05 아키텍처 전환(d29b90d): Google Sheets Apps Script(Sentences 탭 GET/POST 및 API_TOKEN 선택 보호)로 문장 DB 이관 및 시트 연결 설정 메뉴 추가",
-        "기본 홈 화면을 3D 회전 플래시카드 뷰로 개편하고 원어민 발음 재생(TTS 0.8x~1.2x), 셔플, 중요 문장 북마크, 라이트/다크 테마 제공",
-        "유연 채점 타이핑 & 음성 스피킹 뷰: 단어 단위 Diff 비교, 핵심 어휘 힌트, Web Speech API 마이크 발음 정확도(STT) 점수 산출",
-        "로컬 C:\\Gemini\\EnglishStudio 작업본에 4단계 Google Sheets 연결 예시 가이드 및 샘플 데이터 복사 기능 개선 작업 중"
+        "2026-12-12 업데이트(ef097b3): 장문 독해 모드 신설, Passages 시트 API 지원, 4단계 Google Sheets 등록 가이드 및 예시 복사 기능 정식 배포",
+        "Google Sheets Apps Script(Sentences·Passages 탭 GET/POST 및 API_TOKEN 선택 보호)와 시트 연결 설정 메뉴 지원",
+        "기본 홈 화면을 3D 회전 플래시카드 뷰로 구성하고 원어민 발음 재생(TTS 0.8x~1.2x), 셔플, 북마크, 라이트/다크 테마 제공",
+        "유연 채점 타이핑 & 음성 스피킹 뷰: 단어 단위 Diff 비교, 핵심 어휘 힌트, Web Speech API 마이크 발음 정확도(STT) 점수 산출"
       ],
       relationNote: "RegexLearn·DockerLearn과 함께 별도 서버 운영 부담 없이 브라우저와 개인 Google Sheets만으로 완결된 학습 경험을 제공해요.",
       todos: [
-        { id: "en-1", text: "로컬 index.html / media_english_review.html의 4단계 Google Sheets 등록 가이드 수정분 검증 후 커밋·배포 검토", priority: "medium", done: false },
         { id: "en-2", text: "북마크 및 오답 문장만 모아 푸는 집중 복습 필터 고도화 검토", priority: "low", done: false }
       ],
       localLaunch: {
@@ -365,29 +522,29 @@ window.SCHUNA_HUB_DATA = {
     {
       id: "workout-coach",
       name: "workout_coach",
-      title: "Workout Coach (웨이트 & 유산소 트레이닝 어시스턴트)",
-      subtitle: "AI 주간 추천 루틴 연동 · 웨이트 슈퍼세트 & 유산소 트래킹 · 구글 시트 양방향 PWA v4",
+      title: "Workout Coach (웨이트 · 유산소 · 인바디 어시스턴트)",
+      subtitle: "4탭 UI 단순화 · 인바디(신체 측정 기록) 양방향 연동 · AI 주간 추천 루틴 · PWA",
       category: "fitness-analytics",
-      categoryLabel: "피트니스 · 데이터",
+      categoryLabel: "피트니스 · 식단",
       visibility: "public",
       language: "HTML",
-      techStack: ["HTML5 / JS", "PWA (sw.js v4)", "AI Weekly Routine Sync", "Screen Wake Lock API", "Google Apps Script"],
+      techStack: ["HTML5 / JS", "PWA (Service Worker)", "InBody Sheet Sync", "AI Weekly Routine", "Screen Wake Lock API", "Google Apps Script"],
       repoUrl: "https://github.com/schuna/workout_coach",
       liveUrl: "https://schuna.github.io/workout_coach/",
       liveStatus: "live",
       deployType: "static-webapp",
-      statusBadge: "AI 주간 추천 루틴 연동 & PWA v4 (Live)",
+      statusBadge: "4탭 UI & 인바디 양방향 연동 완료 (Live)",
       statusLevel: "completed",
       progress: 99,
-      lastUpdated: "2026-11-29",
-      summary: "스마트폰 홈 화면에 설치해 체육관 오프라인 환경에서도 바로 쓰는 웨이트 & 유산소 트레이닝 전용 PWA예요. Google Sheets의 AI 주간 추천 루틴 연동과 2~3종목 슈퍼세트, 러닝머신 기록, 오프라인 캐시를 지원해요.",
+      lastUpdated: "2026-12-28",
+      summary: "스마트폰 홈 화면에 설치해 체육관 오프라인 환경에서도 바로 쓰는 웨이트·유산소·인바디 통합 트레이닝 PWA예요. 4탭 단순화 네비게이션과 Google Sheets 신체 측정 기록·AI 주간 추천 루틴 양방향 연동을 지원해요.",
       highlights: [
-        "2026-11-29 업데이트(ed5f2a5): 최상단 추천 탭 신설, Google Sheets 주간 추천 루틴 Apps Script doGet 파싱(readWeeklyRoutine) 및 다중 주차·요일 필터·오프라인 캐시(wt_weekly_routine) 구현",
-        "추천 루틴 자동화: 종목 카드별 개별 시작, 미등록 웨이트 종목 자동 등록, 오늘의 웨이트 일괄 담기, 유산소 목표치 자동 입력 및 운동 기록 대조 완료 배지 표시",
-        "라이트 모드 대비 개선 및 PWA 오프라인 캐시 버전 v4(workout-coach-v4) 업데이트",
-        "운동 선택 바구니(Dock) 슈퍼세트 진행, Epley 추정 1RM 트래킹, 절대시간 휴식 타이머, 최근 10주 잔디 히트맵 완비"
+        "2026-12-28 업데이트(6ae99ef): 상단 네비게이션 4탭(추천·운동·통계·설정) 단순화 및 2단 세그먼트 서브탭 정리",
+        "인바디 양방향 연동: Google Sheets 신체 측정 기록 탭 동기화(wt_inbody_logs 오프라인 캐시), 최신 체성분 요약 카드, 직전·베스트 증감, 순수 SVG 추이 차트",
+        "AI 주간 추천 루틴(readWeeklyRoutine): 다중 주차·요일 필터, 미등록 종목 자동 등록, 오늘의 웨이트 일괄 담기 및 완료 배지 표시",
+        "운동 선택 바구니(Dock) 슈퍼세트, 유산소/러닝머신, Epley 추정 1RM, 절대시간 휴식 타이머, 최근 10주 잔디 히트맵 완비"
       ],
-      relationNote: "현재 https://schuna.github.io/workout_coach/ 에서 운영 중이며, 웨이트·유산소·추천 루틴 기록은 suunto-fit-analytics의 심박·회복 지표와 상호 보완돼요.",
+      relationNote: "현재 https://schuna.github.io/workout_coach/ 에서 운영 중이며, yumtrack(식단) 및 suunto-fit-analytics(심박·회복)와 상호 보완돼요.",
       todos: [
         { id: "wc-1", text: "자주 묶어 하는 슈퍼세트·유산소 마무리 루틴 프리셋 저장 기능 검토", priority: "low", done: false }
       ],
@@ -803,28 +960,28 @@ window.SCHUNA_HUB_DATA = {
 
   syncDiagnostics: [
     {
-      repo: "16개 핵심 레포지터리 전체 (C:\\Gemini\\*)",
-      localPath: "C:\\Gemini\\[16개 폴더 전체]",
+      repo: "20개 핵심 레포지터리 전체 (C:\\Gemini\\*)",
+      localPath: "C:\\Gemini\\[20개 폴더 전체]",
       status: "ok",
-      statusLabel: "16/16 동기화 완료 (2026-12-11)",
-      detail: "원격 커밋이 앞서 있던 OpenSynd(Phase 0~1-C 36k-tick 수직 슬라이스 및 Unity 6 URP 렌더러) 로컬 Pull을 완료했고, GitManager(22개 저장소 재스캔), EnglishStudio(Google Sheets Apps Script 이관), workout_coach(AI 주간 추천 루틴 PWA v4)까지 16개 저장소 모두 동기화했어요.",
+      statusLabel: "20/20 동기화 완료 (2027-01-01)",
+      detail: "신규 4종(yumtrack Live #8, sqlite_code_graph_poc, sysmon-mcp v0.2.0, MaxStudio 로컬 Pull 완료)을 등록하고, workout_coach(4탭·인바디 연동), EnglishStudio(장문 독해 모드), GitManager(2027-01-01 재스캔)까지 20개 저장소를 모두 동기화했어요.",
       fixCommand: "Get-ChildItem C:\\Gemini -Directory | ForEach-Object { if (Test-Path \"$($_.FullName)\\.git\") { Write-Host $_.Name; git -C $_.FullName status -sb } }"
     },
     {
-      repo: "OpenSynd Phase 0~1-C 원격 커밋 로컬 Pull 완료",
-      localPath: "C:\\Gemini\\OpenSynd",
+      repo: "신규 등록 4종 (yumtrack · MaxStudio · Code Graph · sysmon-mcp)",
+      localPath: "C:\\Gemini\\yumtrack · MaxStudio · sqlite_code_graph_poc · sysmon-mcp",
       status: "ok",
-      statusLabel: "Fast-Forward Pull 완료 (accff95)",
-      detail: "OpenSynd의 Phase 0 결정론적 코어·Unity 6000.6 URP 스파이크, Phase 1-A 도로/월드젠, Phase 1-B 4인 분대 전투, Phase 1-C 36k-tick 수직 슬라이스 게이트(5개 커밋)를 로컬에 동기화했어요.",
-      fixCommand: "git -C C:\\Gemini\\OpenSynd log -n 5 --oneline ; dotnet test C:\\Gemini\\OpenSynd\\OpenSynd.sln"
+      statusLabel: "2026-12-25 ~ 2027-01-01 신규 반영",
+      detail: "yumtrack(GitHub Pages 라이브 #8, React 19 + Recharts + Apps Script 식단 대시보드), MaxStudio(Fast-forward Pull 5e7a1f5, 프로세스 가드 리포터), sqlite_code_graph_poc(TS/JS/C#/Go tree-sitter + FastMCP), sysmon-mcp(v0.2.0 Go 폐쇄망 모니터)를 추가했어요.",
+      fixCommand: "foreach ($d in @('yumtrack','MaxStudio','sqlite_code_graph_poc','sysmon-mcp')) { Write-Host \"=== $d ===\"; git -C \"C:\\Gemini\\$d\" log -n 1 --oneline }"
     },
     {
-      repo: "GitManager · EnglishStudio · workout_coach 최신 반영",
-      localPath: "C:\\Gemini\\GitManager · EnglishStudio · workout_coach",
+      repo: "workout_coach · EnglishStudio · GitManager 최신 반영",
+      localPath: "C:\\Gemini\\workout_coach · EnglishStudio · GitManager",
       status: "ok",
-      statusLabel: "2026-11-29 ~ 12-11 업데이트 반영",
-      detail: "GitManager(전체 22개 저장소 감사 번들 재스캔 및 유지 확정), EnglishStudio(Google Sheets Apps Script 이관·플래시카드 홈 전환, 로컬 4단계 가이드 미커밋 2건 확인), workout_coach(AI 주간 추천 루틴 연동 PWA v4) 상태를 허브에 반영했어요.",
-      fixCommand: "foreach ($d in @('GitManager','EnglishStudio','workout_coach')) { Write-Host \"=== $d ===\"; git -C \"C:\\Gemini\\$d\" status -sb; git -C \"C:\\Gemini\\$d\" log -n 1 --oneline }"
+      statusLabel: "2026-12-12 ~ 2027-01-01 업데이트",
+      detail: "workout_coach(4탭 단순화 및 인바디 신체 측정 기록 양방향 연동), EnglishStudio(장문 독해 모드·Passages 시트·4단계 가이드 배포 완료), GitManager(전체 GitHub 저장소 2027-01-01 감사 재스캔)를 허브에 반영했어요.",
+      fixCommand: "foreach ($d in @('workout_coach','EnglishStudio','GitManager')) { Write-Host \"=== $d ===\"; git -C \"C:\\Gemini\\$d\" log -n 1 --oneline }"
     },
     {
       repo: "웹앱 3종 정적 빌드 재배포 원클릭 스크립트",

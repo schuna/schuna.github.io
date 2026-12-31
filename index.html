@@ -6,12 +6,12 @@
     <title>Schuna Engineering &amp; Project Hub · GitHub Pages</title>
     <meta
       name="description"
-      content="AI 에이전트 거버넌스, 2D/3D 게임 및 시뮬레이션 엔진, 반도체 시뮬레이션, 인터랙티브 개발·어학 학습, 피트니스 애널리틱스 16개 핵심 레포지터리와 7종 웹앱을 한눈에 탐색하고 체험하는 엔지니어링 쇼케이스."
+      content="AI 에이전트 거버넌스, MCP 서버, 2D/3D 게임 및 시뮬레이션 엔진, 반도체 시뮬레이션, 인터랙티브 개발·어학 학습, 피트니스·식단 애널리틱스 20개 핵심 레포지터리와 8종 웹앱을 한눈에 탐색하고 체험하는 엔지니어링 쇼케이스."
     />
     <meta property="og:title" content="Schuna Engineering &amp; Project Hub · GitHub Pages" />
     <meta
       property="og:description"
-      content="16개 핵심 레포지터리와 7종 라이브 웹앱을 담은 애플/벤토 스타일 엔지니어링 쇼케이스"
+      content="20개 핵심 레포지터리와 8종 라이브 웹앱을 담은 애플/벤토 스타일 엔지니어링 쇼케이스"
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -74,16 +74,16 @@
       <!-- 1. Product Statement Hero -->
       <section class="hero-section">
         <p id="hero-meta" class="hero-kicker">
-          Schuna Engineering Portfolio · 16 Repositories · 7 Live Web Apps
+          Schuna Engineering Portfolio · 20 Repositories · 8 Live Web Apps
         </p>
         <h1 class="hero-title">직접 설계하고 바로 실행하는 엔지니어링 쇼케이스.</h1>
         <p class="hero-lead">
-          AI 오케스트레이션부터 3D 시뮬레이션 엔진, DDR5 고속 신호 무결성, 인메모리 실습
-          스튜디오까지. 모든 프로젝트를 한눈에 탐색하고 브라우저에서 즉시 체험하세요.
+          AI 오케스트레이션과 MCP 서버부터 3D 시뮬레이션 엔진, DDR5 고속 신호 무결성,
+          인메모리 실습 스튜디오, 식단·피트니스 대시보드까지. 모든 프로젝트를 브라우저에서 즉시 체험하세요.
         </p>
         <div class="hero-actions">
           <a href="#live-demos" class="btn-hero-primary">
-            <span>라이브 웹앱 7종 체험하기</span>
+            <span>라이브 웹앱 8종 체험하기</span>
             <svg
               width="16"
               height="16"
@@ -253,19 +253,37 @@
             />
           </div>
           <div class="bento-pad-compact">
-            <div class="bento-kicker-muted">AI 에이전트 · 클라우드 자동화</div>
-            <h2 class="bento-title-sm">Squadron &amp; GitManager</h2>
+            <div class="bento-kicker-muted">AI 에이전트 · MCP 서버 · 자동화</div>
+            <h2 class="bento-title-sm">MCP 서버 &amp; AI 자동화</h2>
             <p class="bento-desc-muted">
-              22개 원격 저장소 감사 백업, 토큰 압축, 실시간 멀티 에이전트 웹 관제 시스템.
+              SQLite 코드 그래프 MCP, Go 폐쇄망 시스템 모니터, 저장소 감사 백업, 멀티 에이전트 웹 관제 시스템.
             </p>
-            <button
-              type="button"
-              class="text-link-blue mt-sm"
-              data-open-repo="GitManager"
-              data-open-tab="details"
-            >
-              아키텍처 살펴보기 →
-            </button>
+            <div class="bento-text-links">
+              <button
+                type="button"
+                class="text-link-blue"
+                data-open-repo="sqlite_code_graph_poc"
+                data-open-tab="details"
+              >
+                Code Graph →
+              </button>
+              <button
+                type="button"
+                class="text-link-blue"
+                data-open-repo="sysmon-mcp"
+                data-open-tab="details"
+              >
+                sysmon-mcp →
+              </button>
+              <button
+                type="button"
+                class="text-link-blue"
+                data-open-repo="GitManager"
+                data-open-tab="details"
+              >
+                GitManager →
+              </button>
+            </div>
           </div>
         </article>
 
@@ -274,46 +292,54 @@
           <div class="metrics-stack">
             <div class="bento-kicker-muted">아카이브 스냅샷</div>
             <div>
-              <div id="metric-repo-count" class="metric-value">16</div>
+              <div id="metric-repo-count" class="metric-value">20</div>
               <div class="metric-label">통합 관리 중인 핵심 레포지터리</div>
             </div>
             <div>
-              <div id="metric-avg-progress" class="metric-value">92%</div>
+              <div id="metric-avg-progress" class="metric-value">93%</div>
               <div class="metric-label">전체 프로젝트 평균 진척도</div>
             </div>
           </div>
           <div class="metrics-footer">
-            <div class="metric-label">피트니스 트랙 바로가기</div>
+            <div class="metric-label">피트니스 · 식단 트랙 바로가기</div>
+            <button
+              type="button"
+              class="text-link-blue"
+              data-open-repo="yumtrack"
+              data-open-tab="preview"
+            >
+              YumTrack 식단 대시보드 →
+            </button>
             <button
               type="button"
               class="text-link-blue"
               data-open-repo="workout_coach"
               data-open-tab="preview"
             >
-              Workout Coach PWA v4 →
+              Workout Coach PWA →
             </button>
           </div>
         </article>
       </section>
 
-      <!-- 3. Live Web Apps Gallery (7종) -->
+      <!-- 3. Live Web Apps Gallery (8종) -->
       <section id="live-demos" class="section-block space-section">
         <div class="section-header-row">
           <div>
             <div class="section-kicker">Instant Browser Experience</div>
-            <h2 class="section-title">지금 바로 써볼 수 있는 웹앱 7종</h2>
+            <h2 class="section-title">지금 바로 써볼 수 있는 웹앱 8종</h2>
           </div>
           <p class="section-sub">카드를 눌러 인라인 프리뷰나 상세 구현 명세를 확인하세요.</p>
         </div>
         <div id="live-apps-grid" class="apps-grid"></div>
       </section>
 
-      <!-- 4. Filtered Repository Collection (16개) -->
+      <!-- 4. Filtered Repository Collection (20개) -->
       <section id="repositories" class="section-block space-section">
         <div class="section-header-row">
           <div>
             <div class="section-kicker">Complete Engineering Index</div>
-            <h2 class="section-title">전체 레포지터리 16개</h2>
+            <h2 class="section-title">전체 레포지터리 20개</h2>
           </div>
           <div class="repo-controls">
             <div class="search-box">
@@ -379,7 +405,7 @@
           <div class="surface-card">
             <div class="card-top-meta">
               <h3 class="card-heading">저장소 동기화 &amp; 배포 명령</h3>
-              <span class="mono-meta">16/16 정상</span>
+              <span class="mono-meta">20/20 정상</span>
             </div>
             <div id="sync-list" class="sync-list"></div>
           </div>
@@ -390,7 +416,7 @@
     <!-- Footer -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© 2026 <strong>schuna</strong> · GitHub Pages 정적 엔지니어링 쇼케이스</p>
+        <p>© 2027 <strong>schuna</strong> · GitHub Pages 정적 엔지니어링 쇼케이스</p>
         <div id="footer-links" class="footer-links"></div>
       </div>
     </footer>
@@ -526,7 +552,7 @@
         <div id="command-results" class="command-results"></div>
         <div class="command-footer">
           <span>↑↓ 이동 · Enter 열기 · Esc 닫기</span>
-          <span id="command-count">16 Repos · 7 Live Apps</span>
+          <span id="command-count">20 Repos · 8 Live Apps</span>
         </div>
       </div>
     </div>
